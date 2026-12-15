@@ -1,16 +1,16 @@
 {
-  "name": "Biblioteca INFANT",
-  "slug": "biblioteca-infant",
-  "version": "2.6.0",
-  "author": "<a href='https://infant.org.pe'>INFANT</a>",
-  "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.6.0.zip",
-  "requires": "6.2",
-  "tested": "6.7",
-  "requires_php": "8.2",
-  "last_updated": "2026-12-15 17:11:00",
-  "sections": {
-    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con lector PDF.js local, reproductor de audio integrado, ficha bibliográfica completa y personalización total.</p>",
-    "changelog": "<h4>2.2.0</h4><ul><li>Actualizador automático nativo conectado a GitHub (wp-plugins-updates).</li></ul><h4>2.1.0</h4><ul><li>Personalización total y lector PDF.js local con modo libro, modo noche y búsqueda.</li></ul>"
-  }
+    "name":  "Biblioteca INFANT",
+    "slug":  "biblioteca-infant",
+    "version":  "2.7.0",
+    "author":  "\u003ca href=\u0027https://wa.me/51994447715\u0027\u003eAbel Daza\u003c/a\u003e",
+    "homepage":  "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
+    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.7.0.zip",
+    "requires":  "6.2",
+    "tested":  "6.7",
+    "requires_php":  "8.2",
+    "last_updated":  "2026-12-15 17:40:00",
+    "sections":  {
+                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con lector PDF.js local, muestra de 3 páginas para publicaciones de pago, ficha bibliográfica en pop-up reordenable, líneas de acción y personalización total.\u003c/p\u003e",
+                     "changelog":  "\u003ch4\u003e2.7.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003ePersonalización organizada por Principal (Lista), Vista Individual y Global.\u003c/li\u003e\u003cli\u003eFicha Bibliográfica en pop-up limpio y orden arrastrable de campos desde el admin.\u003c/li\u003e\u003cli\u003eSelector directo de Líneas de Acción en el editor de publicaciones.\u003c/li\u003e\u003cli\u003eProtección CSS para que el tema de WordPress no sobrescriba colores de botones ni títulos.\u003c/li\u003e\u003c/ul\u003e\u003ch4\u003e2.6.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eResponsive total, colores de botones, líneas de acción INFANT, campos personalizables, aviso sin fines de lucro, lightbox de portada y controles PDF.js.\u003c/li\u003e\u003c/ul\u003e"
+                 }
 }
