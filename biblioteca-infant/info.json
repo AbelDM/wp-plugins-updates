@@ -1,0 +1,9 @@
+{
+  "version": "2.1.0",
+  "download_url": "https://github.com/AbelDM/wp-plugins-updates/raw/main/biblioteca-editorial-pro/biblioteca-editorial-pro.zip",
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "8.0",
+  "last_updated": "2026-12-15",
+  "changelog": "<h4>Versión 1.0.0</h4><ul><li>Lanzamiento inicial del plugin.</li></ul>"
+}
