@@ -1,14 +1,14 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.2.0",
+  "version": "2.6.0",
   "author": "<a href='https://infant.org.pe'>INFANT</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
   "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-15 15:45:00",
+  "last_updated": "2026-12-15 17:11:00",
   "sections": {
     "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con lector PDF.js local, reproductor de audio integrado, ficha bibliográfica completa y personalización total.</p>",
     "changelog": "<h4>2.2.0</h4><ul><li>Actualizador automático nativo conectado a GitHub (wp-plugins-updates).</li></ul><h4>2.1.0</h4><ul><li>Personalización total y lector PDF.js local con modo libro, modo noche y búsqueda.</li></ul>"
