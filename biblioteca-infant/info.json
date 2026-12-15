@@ -4,7 +4,7 @@
   "version": "2.6.0",
   "author": "<a href='https://infant.org.pe'>INFANT</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.6.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
