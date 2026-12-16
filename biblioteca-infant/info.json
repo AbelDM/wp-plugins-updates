@@ -1,16 +1,16 @@
 {
     "name":  "Biblioteca INFANT",
     "slug":  "biblioteca-infant",
-    "version":  "2.11.0",
+    "version":  "2.12.0",
     "author":  "\u003ca href=\u0027https://wa.me/51994447715\u0027\u003eAbel Daza\u003c/a\u003e",
     "homepage":  "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.11.0.zip",
+    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.12.0.zip",
     "requires":  "6.2",
     "tested":  "6.7",
     "requires_php":  "8.2",
-    "last_updated":  "2026-12-15 19:56:00",
+    "last_updated":  "2026-12-15 20:12:00",
     "sections":  {
-                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y enlaces externos (Google Drive, Dropbox, OneDrive, MEGA), íconos Lucide, lector PDF.js y personalización total.\u003c/p\u003e",
-                     "changelog":  "\u003ch4\u003e2.11.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eOpción de enlace externo de publicación (Google Drive, Dropbox, OneDrive, MEGA, etc.) con conteo de descargas, protección por contraseña y vista embebida automática para Google Drive.\u003c/li\u003e\u003cli\u003eAutor colocado en la misma línea horizontal que tamaño PDF, vistas y descargas/compras para tarjetas más compactas.\u003c/li\u003e\u003cli\u003eÍcono directo de compartir en redes sociales (WhatsApp, Facebook, X, LinkedIn y Copiar enlace) en tarjetas y vista individual.\u003c/li\u003e\u003cli\u003eBotón Descargar más grande y destacado en la vista individual.\u003c/li\u003e\u003c/ul\u003e"
+                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y enlaces externos, selector gráfico de íconos Lucide, lector PDF.js y personalización total.\u003c/p\u003e",
+                     "changelog":  "\u003ch4\u003e2.12.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eEliminada la palabra ENLACE junto al peso manual en enlaces externos.\u003c/li\u003e\u003cli\u003eSelector gráfico visual de íconos Lucide en Personalización.\u003c/li\u003e\u003cli\u003eColores y hover configurables para el botón Compartir + ícono y texto en cada red social del menú desplegable.\u003c/li\u003e\u003cli\u003eContadores de vistas y descargas/compras movidos fuera de la Ficha Bibliográfica hacia la barra junto a Leer en línea.\u003c/li\u003e\u003cli\u003eEliminada la etiqueta Oferta de la imagen de portada en vista individual.\u003c/li\u003e\u003c/ul\u003e"
                  }
 }
