@@ -1,16 +1,16 @@
 {
     "name":  "Biblioteca INFANT",
     "slug":  "biblioteca-infant",
-    "version":  "2.10.0",
+    "version":  "2.11.0",
     "author":  "\u003ca href=\u0027https://wa.me/51994447715\u0027\u003eAbel Daza\u003c/a\u003e",
     "homepage":  "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.10.0.zip",
+    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.11.0.zip",
     "requires":  "6.2",
     "tested":  "6.7",
     "requires_php":  "8.2",
-    "last_updated":  "2026-12-15 19:26:00",
+    "last_updated":  "2026-12-15 19:56:00",
     "sections":  {
-                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con librería de íconos Lucide local, lector PDF.js, muestra de 3 páginas para publicaciones de pago, ficha bibliográfica en pop-up de 2 columnas y personalización total.\u003c/p\u003e",
-                     "changelog":  "\u003ch4\u003e2.10.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eCorrección de carga CSS mediante wp_add_inline_style para que el tamaño y grosor de títulos en tarjetas y pop-up se apliquen siempre.\u003c/li\u003e\u003cli\u003eTamaño editable del título del pop-up de vista previa.\u003c/li\u003e\u003cli\u003ePrecios de publicaciones de pago mucho más destacados con contenedor resaltado, tipografía ampliada e insignia de descuento.\u003c/li\u003e\u003cli\u003ePop-up de vista previa más ancho (940px), portada ampliada (310px) y etiquetas en una sola fila horizontal.\u003c/li\u003e\u003c/ul\u003e"
+                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y enlaces externos (Google Drive, Dropbox, OneDrive, MEGA), íconos Lucide, lector PDF.js y personalización total.\u003c/p\u003e",
+                     "changelog":  "\u003ch4\u003e2.11.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eOpción de enlace externo de publicación (Google Drive, Dropbox, OneDrive, MEGA, etc.) con conteo de descargas, protección por contraseña y vista embebida automática para Google Drive.\u003c/li\u003e\u003cli\u003eAutor colocado en la misma línea horizontal que tamaño PDF, vistas y descargas/compras para tarjetas más compactas.\u003c/li\u003e\u003cli\u003eÍcono directo de compartir en redes sociales (WhatsApp, Facebook, X, LinkedIn y Copiar enlace) en tarjetas y vista individual.\u003c/li\u003e\u003cli\u003eBotón Descargar más grande y destacado en la vista individual.\u003c/li\u003e\u003c/ul\u003e"
                  }
 }
