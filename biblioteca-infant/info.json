@@ -1,19 +1,19 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.19.0",
+  "version": "2.20.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.19.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.20.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-16 13:35:00",
+  "last_updated": "2026-12-16 15:30:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/biblioteca_infant_plugin_wp/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con control de stock, seguridad reforzada para publicaciones de pago, ficha bibliográfica ampliada, descarga alternativa, lector PDF.js y panel de personalización compacto.</p>",
-    "changelog": "<h4>2.19.0</h4><ul><li>Renombrado Edición a Ejemplares en Ficha Bibliográfica y valores separados por coma mostrados como lista ordenada.</li><li>Etiqueta NUEVO mostrada únicamente en la publicación más reciente subida al catálogo.</li><li>Colores personalizables (fondo, texto y borde) para el Mensaje solidario en publicaciones de pago.</li><li>Control manual de Stock disponible y etiqueta AGOTADO para publicaciones en venta.</li><li>Descripción retirada de las tarjetas del listado general (se muestra únicamente en el pop-up de Vista Rápida junto a datos relevantes de la ficha bibliográfica, botón ADQUIRIR más grande y formato automático página/páginas).</li><li>Nuevo campo opcional de Mensaje adicional / aviso o recomendación por publicación.</li><li>Seguridad reforzada anti-filtración en publicaciones de pago: nunca expone URLs de Drive ni descargas directas en HTML/JSON y exige cabecera interna del lector PDF.js para las muestras.</li><li>Panel de Personalización más compacto y minimalista.</li><li>Vista individual: etiqueta Gratis ubicada en la posición del precio, separador | entre etiquetas y Líneas de Acción, botón Descargar sin la palabra PDF, reemplazo de Breadcrumb por enlace Volver a las publicaciones, alerta para archivos mayores a 10 MB y botón de Descarga alternativa.</li></ul>"
+    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con exportación de Ficha Bibliográfica en Excel/PDF, control de stock, seguridad reforzada para publicaciones de pago, lector PDF.js y personalización total.</p>",
+    "changelog": "<h4>2.20.0</h4><ul><li>Botón ADQUIRIR notoriamente más grande que Ver publicación completa dentro del pop-up de Vista Rápida.</li><li>Eliminada la etiqueta duplicada de año en el pop-up de Vista Rápida y retirada la etiqueta de stock de las tarjetas del listado general.</li><li>Listas inteligentes en Ficha Bibliográfica: solo convierte a lista nombres/equipos separados por coma corta (o cualquier campo con punto y coma / salto de línea), respetando textos largos con comas.</li><li>Peso automático en Ficha Bibliográfica desde archivo local y/o enlace externo (muestra Sin datos si no existe) y eliminado el campo manual redundante.</li><li>Botones para descargar la Ficha Bibliográfica en Excel (.xls) o PDF desde el pop-up, con diseño más compacto.</li><li>Ícono del Mensaje solidario 100% personalizable (selección visual Lucide, tamaño y color).</li><li>Botón Compartir en vista individual ahora muestra el texto Compartir junto al ícono y contador.</li></ul>"
   }
 }
