@@ -1,19 +1,19 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.16.0",
+  "version": "2.17.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.16.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.17.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-15 23:58:00",
+  "last_updated": "2026-12-16 01:15:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/biblioteca_infant_plugin_wp/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y respaldo externo automático, aviso Próximamente, selector gráfico de íconos Lucide, lector PDF.js, contador de compartidos, opciones de pago personalizadas y seguridad anti-descarga.</p>",
-    "changelog": "<h4>2.16.0</h4><ul><li>Nueva opción Próximamente / En proceso por publicación y global con aviso destacado de ADVERTENCIA (ícono + texto editable, activable/desactivable).</li><li>Respaldo automático a enlace externo (Google Drive, Dropbox, OneDrive, MEGA, etc.) si el PDF local no existe o falla al cargar o descargar.</li><li>Filtros de búsqueda general y buscador uniformemente redondeados (cápsula 999px y altura igualada).</li><li>Publicaciones relacionadas mejoradas: configurables en 2, 3 o 4 columnas y con tarjeta compacta enfocada solo en la información relevante.</li><li>Mayor separación entre el título y la descripción en la vista individual cuando no existe subtítulo.</li><li>Botón Citar esta publicación (APA) ajustado a grosor NORMAL (400).</li></ul>"
+    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y respaldo externo automático, ficha bibliográfica ampliada, aviso Próximamente, selector gráfico de íconos Lucide, lector PDF.js, contador de compartidos y seguridad anti-descarga.</p>",
+    "changelog": "<h4>2.17.0</h4><ul><li>Corregida la visualización de los títulos de los filtros de búsqueda general (Tipo, Línea de acción, Autor, Año, Acceso) en todos los navegadores.</li><li>Los múltiples autores (2, 3 o más) ahora se muestran completos sin truncarse en las tarjetas del listado.</li><li>Ficha Bibliográfica ampliada con 15 nuevos campos (Revisión de textos, Dirección Ejecutiva, Cuidado de la Edición, Con el apoyo de, Con el auspicio de, Proyecto, Coordinación del Proyecto, Coordinadora de la investigación, Equipo de Investigación, Equipo de Colaboradores, Elaboración, Ponencias, Historias de vida, Fotografías y Transcripción) y renombrado Editor a Derechos de Edición.</li><li>Popup de Ficha Bibliográfica más ancho (hasta 1120px en 2 columnas) para una lectura más cómoda.</li><li>Etiqueta GRATIS reubicada fuera de la portada y colocada al costado del título en la vista individual.</li></ul>"
   }
 }
