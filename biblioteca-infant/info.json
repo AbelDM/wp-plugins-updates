@@ -1,19 +1,19 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.14.0",
+  "version": "2.15.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.14.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.15.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-15 21:20:00",
+  "last_updated": "2026-12-15 21:55:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/biblioteca_infant_plugin_wp/main/assets/images/plugin-icon.svg"
   },
   "sections": {
     "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y enlaces externos, selector gráfico de íconos Lucide, lector PDF.js, contador de compartidos, opciones de pago personalizadas, tipografía/textos 100% personalizables y seguridad anti-descarga.</p>",
-    "changelog": "<h4>2.14.0</h4><ul><li>Corregida la posición de la etiqueta Año en Vista Lista (arriba a la izquierda sin solaparse con las demás etiquetas, que ahora se ubican abajo a la derecha).</li><li>Personalización completa de textos, tamaños y grosores de fuente para subtítulos, descripciones y todos los botones (Listado y Vista Individual).</li><li>Contador de compartidos integrado directamente dentro del botón/ícono de compartir en la vista individual (igual que en el listado principal).</li><li>Botón Ficha Bibliográfica 100% personalizable: texto, tamaño, grosor de fuente, colores, hover e ícono.</li></ul>"
+    "changelog": "<h4>2.15.0</h4><ul><li>Cache-busting con hash opaco en CSS/JS para reflejar cambios al instante sin exponer el número de versión real del plugin.</li><li>Reforzado el posicionamiento de la etiqueta Año en Vista Lista (arriba a la izquierda con prioridad y demás etiquetas abajo a la derecha sin solapamiento).</li><li>Nueva opción para activar o desactivar el mensaje solidario en publicaciones a la venta.</li><li>Personalización independiente para el botón Adquirir/Comprar tanto en la lista general como en la vista individual (colores, hover, tamaño y grosor).</li><li>Corregido el grosor de fuente del botón Ficha Bibliográfica con mayor especificidad frente a temas de WordPress.</li><li>Eliminada la etiqueta Nuevo de la imagen de portada en la vista individual.</li><li>Nuevo control para personalizar el tamaño de todos los íconos mostrados en la vista individual.</li></ul>"
   }
 }
