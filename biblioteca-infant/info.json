@@ -1,16 +1,16 @@
 {
     "name":  "Biblioteca INFANT",
     "slug":  "biblioteca-infant",
-    "version":  "2.8.0",
+    "version":  "2.9.0",
     "author":  "\u003ca href=\u0027https://wa.me/51994447715\u0027\u003eAbel Daza\u003c/a\u003e",
     "homepage":  "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.8.0.zip",
+    "download_url":  "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.9.0.zip",
     "requires":  "6.2",
     "tested":  "6.7",
     "requires_php":  "8.2",
-    "last_updated":  "2026-12-15 18:18:00",
+    "last_updated":  "2026-12-15 18:56:00",
     "sections":  {
-                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con lector PDF.js local, muestra de 3 páginas para publicaciones de pago, ficha bibliográfica en pop-up reordenable, líneas de acción y personalización total con estados hover.\u003c/p\u003e",
-                     "changelog":  "\u003ch4\u003e2.8.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eColores Hover configurables en todos los botones, ficha bibliográfica y títulos.\u003c/li\u003e\u003cli\u003eColores independientes de fondo y texto para etiquetas (Año, Tipo, Línea de Acción, Versión, Nuevo, Gratis y Oferta).\u003c/li\u003e\u003cli\u003e6 efectos de imagen en portada (3D, Zoom, Flotante, Giro, Brillo y Sin efecto).\u003c/li\u003e\u003cli\u003eEtiqueta Año destacada y más grande.\u003c/li\u003e\u003cli\u003eÍconos personalizables (tamaño y color), separador sutil entre descripción y botones alineados, y botón Volver a la biblioteca al pie.\u003c/li\u003e\u003c/ul\u003e\u003ch4\u003e2.7.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003ePersonalización organizada por Principal, Vista Individual y Global; ficha en pop-up reordenable.\u003c/li\u003e\u003c/ul\u003e"
+                     "description":  "\u003cp\u003eCatálogo editorial digital y repositorio autónomo de publicaciones de INFANT con librería de íconos Lucide local, lector PDF.js, muestra de 3 páginas para publicaciones de pago, ficha bibliográfica en pop-up de 2 columnas y personalización total.\u003c/p\u003e",
+                     "changelog":  "\u003ch4\u003e2.9.0\u003c/h4\u003e\u003cul\u003e\u003cli\u003eColor predeterminado #4559b3 en botones y acento primario.\u003c/li\u003e\u003cli\u003eLibrería local de íconos Lucide (MIT) seleccionables para todos los botones.\u003c/li\u003e\u003cli\u003eBreadcrumb: Inicio / Publicaciones / Tipo / Publicación.\u003c/li\u003e\u003cli\u003eFix de tamaño de título en tarjetas blindado contra estilos del tema.\u003c/li\u003e\u003cli\u003eTodas las Líneas de Acción visibles en tarjetas + contadores de vistas, descargas y compras.\u003c/li\u003e\u003cli\u003eModal de vista previa con jerarquía clara (Año primero, Título \u003e Subtítulo \u003e Descripción).\u003c/li\u003e\u003cli\u003eVista individual: Año arriba a la izquierda, otras etiquetas abajo a la derecha, botón Ficha Bibliográfica estratégico bajo la portada, pop-up en 2 columnas si tiene mucha info y botón Volver a las publicaciones grande y llamativo.\u003c/li\u003e\u003c/ul\u003e"
                  }
 }
