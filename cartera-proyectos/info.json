@@ -1,0 +1,19 @@
+{
+  "name": "Cartera de Proyectos",
+  "slug": "cartera-proyectos",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/cartera_proyectos",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.0.0.zip",
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "8.1",
+  "last_updated": "2026-12-16 16:26:00",
+  "icons": {
+    "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
+  },
+  "sections": {
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, trazabilidad de aliados y selector visual de los 17 ODS oficiales de la ONU.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos (CPT cdp_proyecto, taxonomías Líneas de Acción con 4 términos precargados y Lugares/Territorios).</li><li>Panel de Ficha Técnica por pestañas con estado (En ejecución / Finalizado), URL personalizable, comportamiento del botón (Modal o redirección), actores institucionales, temporalidad y selector visual de los 17 ODS de la ONU.</li><li>Shortcode [cartera_proyectos] con filtros AJAX en tiempo real, búsqueda, paginación y modal accesible de ficha técnica completa.</li><li>Submenús de Ajustes visuales y Acerca del Plugin con autoría y soporte directo.</li><li>Sistema integrado de actualizaciones automáticas conectado a wp-plugins-updates y hardening completo (.htaccess, index.php, Nonces y anti-DoS).</li></ul>"
+  }
+}
