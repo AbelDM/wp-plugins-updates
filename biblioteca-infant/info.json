@@ -1,19 +1,19 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.15.0",
+  "version": "2.16.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.15.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.16.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-15 21:55:00",
+  "last_updated": "2026-12-15 23:58:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/biblioteca_infant_plugin_wp/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y enlaces externos, selector gráfico de íconos Lucide, lector PDF.js, contador de compartidos, opciones de pago personalizadas, tipografía/textos 100% personalizables y seguridad anti-descarga.</p>",
-    "changelog": "<h4>2.15.0</h4><ul><li>Cache-busting con hash opaco en CSS/JS para reflejar cambios al instante sin exponer el número de versión real del plugin.</li><li>Reforzado el posicionamiento de la etiqueta Año en Vista Lista (arriba a la izquierda con prioridad y demás etiquetas abajo a la derecha sin solapamiento).</li><li>Nueva opción para activar o desactivar el mensaje solidario en publicaciones a la venta.</li><li>Personalización independiente para el botón Adquirir/Comprar tanto en la lista general como en la vista individual (colores, hover, tamaño y grosor).</li><li>Corregido el grosor de fuente del botón Ficha Bibliográfica con mayor especificidad frente a temas de WordPress.</li><li>Eliminada la etiqueta Nuevo de la imagen de portada en la vista individual.</li><li>Nuevo control para personalizar el tamaño de todos los íconos mostrados en la vista individual.</li></ul>"
+    "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con soporte para archivos locales y respaldo externo automático, aviso Próximamente, selector gráfico de íconos Lucide, lector PDF.js, contador de compartidos, opciones de pago personalizadas y seguridad anti-descarga.</p>",
+    "changelog": "<h4>2.16.0</h4><ul><li>Nueva opción Próximamente / En proceso por publicación y global con aviso destacado de ADVERTENCIA (ícono + texto editable, activable/desactivable).</li><li>Respaldo automático a enlace externo (Google Drive, Dropbox, OneDrive, MEGA, etc.) si el PDF local no existe o falla al cargar o descargar.</li><li>Filtros de búsqueda general y buscador uniformemente redondeados (cápsula 999px y altura igualada).</li><li>Publicaciones relacionadas mejoradas: configurables en 2, 3 o 4 columnas y con tarjeta compacta enfocada solo en la información relevante.</li><li>Mayor separación entre el título y la descripción en la vista individual cuando no existe subtítulo.</li><li>Botón Citar esta publicación (APA) ajustado a grosor NORMAL (400).</li></ul>"
   }
 }
