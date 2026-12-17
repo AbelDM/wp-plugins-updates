@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.5.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.6.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-16 23:05:00",
+  "last_updated": "2026-12-16 23:32:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, vista interactiva en Mapa del Perú (OpenStreetMap), importación directa desde páginas existentes, galería de fotos de referencia con Lightbox y trazabilidad de aliados y 17 ODS.</p>",
-    "changelog": "<h4>1.5.0</h4><ul><li><strong>Vista de Mapa por proyecto:</strong> al activar <em>Ver proyectos en mapa</em> se muestra la lista de proyectos y, al seleccionar un proyecto, se grafican y enfocan en el mapa únicamente sus puntos/lugares de intervención con popups interactivos.</li><li><strong>Importador directo desde páginas de WordPress:</strong> al crear o editar un proyecto puedes seleccionar una página existente y pulsar <em>Importar datos desde esta página</em> para jalar automáticamente título, descripción, extracto, URL e imagen destacada (compatible con Gutenberg y Editor Clásico).</li><li><strong>Imágenes de referencia en el popup:</strong> nuevo cargador de fotos de referencia (opcional) en la ficha del proyecto, exhibidas como galería interactiva con visor <strong>Lightbox</strong> integrado dentro del popup.</li></ul><h4>1.4.0</h4><ul><li>Portadas edge-to-edge sin vacíos, selector de página relacionada, puntos manuales en el mapa del Perú, filtros en peso 400 y grosor configurable del botón del popup.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, vista interactiva en Mapa del Perú con alcance nacional y puntos de intervención, importación de texto limpio desde páginas, galería de fotos de referencia con Lightbox y trazabilidad de aliados y 17 ODS.</p>",
+    "changelog": "<h4>1.6.0</h4><ul><li><strong>Ajustes rediseñados y compactos por pestañas:</strong> 4 pestañas limpias (<em>General y Portada</em>, <em>Títulos y Botones</em>, <em>Íconos ODS</em> y <em>Seguridad y Datos</em>) con guardado unificado.</li><li><strong>Importador limpio desde página:</strong> ahora importa exclusivamente <em>título</em>, <em>descripción en texto plano limpio</em> y <em>enlace</em>.</li><li><strong>2 tarjetas por fila</strong> establecidas por defecto y <strong>tamaño estándar uniforme de portada</strong> tanto en tarjetas como en el popup.</li><li><strong>Alcance Nacional en el Mapa (ej. Perú):</strong> nueva casilla en la ficha del proyecto para resaltar todo el contorno del país en el mapa.</li><li><strong>Mejoras en la vista de Mapa:</strong> miniaturas más nítidas, etiqueta <em>X lugares de intervención</em> y botón <strong>VER PROYECTO</strong> en el popup de cada marcador enlazado directamente a la página del proyecto.</li></ul><h4>1.5.0</h4><ul><li>Mapa interactivo por selección de proyecto, importador desde páginas WP y galería de fotos de referencia con Lightbox.</li></ul>"
   }
 }
