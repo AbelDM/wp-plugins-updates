@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.1.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.2.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-16 20:56:00",
+  "last_updated": "2026-12-16 21:22:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, trazabilidad de aliados con logos y íconos personalizables de los 17 ODS oficiales de la ONU.</p>",
-    "changelog": "<h4>1.1.1</h4><ul><li>Soporte completo para el hook oficial de WordPress 5.8+ <code>update_plugins_github.com</code> (Update URI) y limpieza automática de caché al comprobar actualizaciones.</li><li>Nuevo enlace directo <strong>Buscar actualizaciones</strong> en la pantalla de Plugins para comprobar nuevas versiones al instante sin esperar el caché.</li></ul><h4>1.1.0</h4><ul><li>Etiquetas visibles y nítidas en los filtros de Lugar / Territorio, Estado y Búsqueda, con barra general más compacta.</li><li>Íconos visuales para los 17 ODS en tarjetas y popup con gestor manual en Ajustes (SVG, PNG, JPG, WEBP).</li><li>Configuración de títulos (tamaño, color, hover), portada flexible/adaptativa, logos institucionales múltiples en Ejecutor/Apoyo/Auspicio, descripción después del título y botón del popup totalmente configurable.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, vista interactiva en Mapa del Perú, trazabilidad de aliados con logos y íconos personalizables de los 17 ODS oficiales de la ONU.</p>",
+    "changelog": "<h4>1.2.0</h4><ul><li>Nueva vista alternativa interactiva <strong>Ver proyectos en mapa</strong> (Mapa del Perú con Leaflet) que agrupa lugares de intervención con marcadores dinámicos, panel lateral y coordenadas automáticas o editables por término.</li><li>Diseño horizontal automático para imágenes verticales (altas) tanto en tarjetas como en el popup, con posición configurable (imagen izquierda o derecha).</li><li>Configuración de grosor de fuente (<code>font-weight</code>) para títulos en tarjetas y popup.</li><li>Configuración independiente del tamaño de los íconos ODS en tarjetas y en popup.</li><li>Botón de tarjeta totalmente configurable (texto por defecto: <strong>VISTA RÁPIDA</strong>, tamaño, colores, hover e ícono).</li><li>Selector gráfico visual de íconos open source (Lucide SVG) en Ajustes para los botones de tarjeta y popup.</li><li>Actualizador automático mejorado con soporte oficial <code>update_plugins_github.com</code> y enlace directo <strong>Buscar actualizaciones</strong> en la pantalla de Plugins.</li></ul><h4>1.1.0</h4><ul><li>Filtros compactos con etiquetas visibles, íconos ODS subibles (SVG/PNG/JPG/WEBP), portada flexible, logos institucionales múltiples y botón del popup configurable.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos.</li></ul>"
   }
 }
