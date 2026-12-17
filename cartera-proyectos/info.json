@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.0.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.1.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-16 16:26:00",
+  "last_updated": "2026-12-16 20:40:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, trazabilidad de aliados y selector visual de los 17 ODS oficiales de la ONU.</p>",
-    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos (CPT cdp_proyecto, taxonomías Líneas de Acción con 4 términos precargados y Lugares/Territorios).</li><li>Panel de Ficha Técnica por pestañas con estado (En ejecución / Finalizado), URL personalizable, comportamiento del botón (Modal o redirección), actores institucionales, temporalidad y selector visual de los 17 ODS de la ONU.</li><li>Shortcode [cartera_proyectos] con filtros AJAX en tiempo real, búsqueda, paginación y modal accesible de ficha técnica completa.</li><li>Submenús de Ajustes visuales y Acerca del Plugin con autoría y soporte directo.</li><li>Sistema integrado de actualizaciones automáticas conectado a wp-plugins-updates y hardening completo (.htaccess, index.php, Nonces y anti-DoS).</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, trazabilidad de aliados con logos y íconos personalizables de los 17 ODS oficiales de la ONU.</p>",
+    "changelog": "<h4>1.1.0</h4><ul><li>Etiquetas visibles y nítidas en los filtros de Lugar / Territorio, Estado y Búsqueda, con una barra general de filtros más compacta.</li><li>Íconos visuales para los 17 ODS en tarjetas y popup, con gestor en Ajustes para subir manualmente cada ícono en SVG, PNG, JPG o WEBP (incluye soporte seguro de subida SVG para administradores).</li><li>Configuración de títulos de proyectos en Ajustes: tamaño (px), color base y color hover.</li><li>Portada flexible y editable (automática/SVG, 16:10, 16:9, 4:3, 1:1 o altura fija, con ajuste cover/contain y color de fondo) con adaptación automática en el popup.</li><li>Subida múltiple de logos institucionales en Ejecutor, Con el apoyo de y Con el auspicio de, visibles dentro del popup.</li><li>Reordenamiento del popup: la descripción del proyecto ahora aparece inmediatamente después del título.</li><li>Botón del popup totalmente configurable en Ajustes (texto editable, tamaño, color de fondo, color de texto, ícono SVG y color de ícono).</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos con CPT, taxonomías, ficha técnica, filtros AJAX y actualizaciones automáticas.</li></ul>"
   }
 }
