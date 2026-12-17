@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.2.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.2.1.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-16 21:22:00",
+  "last_updated": "2026-12-16 21:34:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
     "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, vista interactiva en Mapa del Perú, trazabilidad de aliados con logos y íconos personalizables de los 17 ODS oficiales de la ONU.</p>",
-    "changelog": "<h4>1.2.0</h4><ul><li>Nueva vista alternativa interactiva <strong>Ver proyectos en mapa</strong> (Mapa del Perú con Leaflet) que agrupa lugares de intervención con marcadores dinámicos, panel lateral y coordenadas automáticas o editables por término.</li><li>Diseño horizontal automático para imágenes verticales (altas) tanto en tarjetas como en el popup, con posición configurable (imagen izquierda o derecha).</li><li>Configuración de grosor de fuente (<code>font-weight</code>) para títulos en tarjetas y popup.</li><li>Configuración independiente del tamaño de los íconos ODS en tarjetas y en popup.</li><li>Botón de tarjeta totalmente configurable (texto por defecto: <strong>VISTA RÁPIDA</strong>, tamaño, colores, hover e ícono).</li><li>Selector gráfico visual de íconos open source (Lucide SVG) en Ajustes para los botones de tarjeta y popup.</li><li>Actualizador automático mejorado con soporte oficial <code>update_plugins_github.com</code> y enlace directo <strong>Buscar actualizaciones</strong> en la pantalla de Plugins.</li></ul><h4>1.1.0</h4><ul><li>Filtros compactos con etiquetas visibles, íconos ODS subibles (SVG/PNG/JPG/WEBP), portada flexible, logos institucionales múltiples y botón del popup configurable.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial del plugin Cartera de Proyectos.</li></ul>"
+    "changelog": "<h4>1.2.1</h4><ul><li>Corrección crítica (hotfix): tipado defensivo (<code>mixed</code>) en el filtro <code>update_plugins_github.com</code> y en todos los hooks de WordPress para eliminar cualquier conflicto de <code>TypeError</code> con otros plugins que también actualizan desde GitHub.</li><li>Constante <code>CACHE_TTL</code> definida con valor escalar puro para compatibilidad total en todos los entornos PHP/WordPress.</li></ul><h4>1.2.0</h4><ul><li>Vista alternativa interactiva en Mapa del Perú (Leaflet), diseño horizontal automático para portadas verticales en tarjetas y popup, selector gráfico de íconos Lucide, grosor de fuente de títulos, tamaño configurable de íconos ODS y botón de tarjeta configurable (VISTA RÁPIDA por defecto).</li></ul><h4>1.1.0</h4><ul><li>Filtros compactos con etiquetas visibles, íconos ODS subibles (SVG/PNG/JPG/WEBP), portada flexible, logos institucionales múltiples y botón del popup configurable.</li></ul>"
   }
 }
