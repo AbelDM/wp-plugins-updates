@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.9.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.10.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-17 16:25:00",
+  "last_updated": "2026-12-17 17:32:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú con biblioteca sincronizada de lugares (con público objetivo y fotos), colores por Línea de Acción, popovers interactivos de los 17 ODS con íconos y ajustes exclusivos para el Popup de Proyectos.</p>",
-    "changelog": "<h4>1.9.0</h4><ul><li><strong>Lugares de intervención guardados y sincronizados en el sistema:</strong> todos los puntos de intervención (incluidos los creados en proyectos anteriores) se sincronizan automáticamente en la biblioteca global para reutilizarlos con un clic en nuevos proyectos.</li><li><strong>Lista más compacta en la vista Mapa:</strong> los lugares de intervención numerados se muestran en un formato horizontal compacto tipo píldoras.</li><li><strong>Fotos opcionales y campo 'Dirigido a' en puntos del mapa:</strong> cada punto de intervención permite registrar a quiénes está dirigido y subir una o varias fotos opcionales que se muestran en el popup del mapa con visor ampliado (lightbox).</li><li><strong>Estado inline y diferenciación visual de tarjetas finalizadas:</strong> el estado (<em>Estado: En ejecución / Finalizado</em>) ahora aparece junto al periodo y los proyectos finalizados presentan un color y borde diferenciados en la tarjeta.</li><li><strong>Nueva pestaña de ajustes 'Popup de Proyectos':</strong> panel exclusivo para configurar el tamaño/proporción/ajuste de la portada del popup, tamaño, grosor y color de títulos, subtítulos y texto, altura de logos y botón CTA del popup.</li><li><strong>Popovers de ODS con ícono y grosor normal (400):</strong> el popup interactivo de cada ODS ahora muestra su ícono/imagen correspondiente y usa grosor de fuente normal (400), igual que el subtítulo <em>Objetivos de Desarrollo Sostenible (ODS) Vinculados</em> en el popup del proyecto.</li></ul><h4>1.8.0</h4><ul><li>Biblioteca reutilizable de puntos de intervención, popover interactivo de ODS, colores configurables por Línea de Acción, región en vista Mapa y bloque institucional compacto.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú interactivo con biblioteca de puntos, detección automática de proyectos finalizados por fecha, popovers de ODS con íconos y ajustes exclusivos del Popup de Proyectos.</p>",
+    "changelog": "<h4>1.10.0</h4><ul><li><strong>Estado automático FINALIZADO por fecha de finalización:</strong> si la fecha o año de finalización de un proyecto es menor a la fecha actual, el proyecto se muestra y filtra automáticamente como <em>Finalizado</em> (en tarjetas, popup, mapa, filtro por estado y tabla de administración).</li><li><strong>Tarjetas más limpias sin etiqueta de Línea de Acción:</strong> se retiró la etiqueta de Línea de Acción de la portada de las tarjetas para mostrarla únicamente dentro del popup del proyecto.</li><li><strong>Opción de Target (_blank / _self) para el botón VER MÁS del Popup:</strong> nueva opción en <em>Ajustes → Popup de Proyectos</em> para elegir si el enlace se abre en una nueva pestaña o en la misma pestaña.</li><li><strong>Cierre/contracción al volver a presionar el mismo proyecto en la vista Mapa:</strong> hacer clic nuevamente sobre el proyecto seleccionado contrae su lista de lugares de intervención y limpia los marcadores del mapa.</li></ul><h4>1.9.0</h4><ul><li>Lugares de intervención guardados y sincronizados, lista compacta en mapa, fotos y campo Dirigido a en puntos, estado inline y color diferenciado para finalizados, pestaña exclusiva Popup de Proyectos y popovers ODS con ícono y peso Normal (400).</li></ul>"
   }
 }
