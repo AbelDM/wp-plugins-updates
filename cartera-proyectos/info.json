@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.8.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.9.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-17 15:12:00",
+  "last_updated": "2026-12-17 16:25:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú con biblioteca reutilizable de puntos, colores por Línea de Acción, popovers interactivos de los 17 ODS y bloque institucional compacto.</p>",
-    "changelog": "<h4>1.8.0</h4><ul><li><strong>Biblioteca reutilizable de puntos de intervención:</strong> los lugares/puntos guardados en un proyecto quedan almacenados globalmente para seleccionarlos con un clic al crear o editar otros proyectos.</li><li><strong>Popover interactivo de ODS:</strong> al hacer clic en cualquier ícono de ODS (en tarjetas o dentro del popup) se abre una tarjeta informativa con su color oficial, nombre y explicación de qué trata ese objetivo.</li><li><strong>Colores diferenciados y configurables por Línea de Acción:</strong> cada Línea de Acción tiene su propio color en tarjetas, filtro y popup, editable desde <em>Ajustes → General y Portada</em>.</li><li><strong>Región junto a lugares de intervención en el Mapa:</strong> ahora muestra texto natural como <em>6 lugares de intervención en Loreto y Lima</em>.</li><li><strong>Bloque institucional rediseñado en el Popup:</strong> diseño compacto y ejecutivo para <em>PERIODO</em>, <em>EJECUTOR(ES)</em>, <em>CON EL APOYO DE</em> y <em>CON EL AUSPICIO DE</em>.</li></ul><h4>1.7.0</h4><ul><li>Lista numerada de puntos en mapa, múltiples lugares en tarjetas, ajustes globales para shortcode, compartir y vistas, importador breve sin shortcodes y plural automático EJECUTORES.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú con biblioteca sincronizada de lugares (con público objetivo y fotos), colores por Línea de Acción, popovers interactivos de los 17 ODS con íconos y ajustes exclusivos para el Popup de Proyectos.</p>",
+    "changelog": "<h4>1.9.0</h4><ul><li><strong>Lugares de intervención guardados y sincronizados en el sistema:</strong> todos los puntos de intervención (incluidos los creados en proyectos anteriores) se sincronizan automáticamente en la biblioteca global para reutilizarlos con un clic en nuevos proyectos.</li><li><strong>Lista más compacta en la vista Mapa:</strong> los lugares de intervención numerados se muestran en un formato horizontal compacto tipo píldoras.</li><li><strong>Fotos opcionales y campo 'Dirigido a' en puntos del mapa:</strong> cada punto de intervención permite registrar a quiénes está dirigido y subir una o varias fotos opcionales que se muestran en el popup del mapa con visor ampliado (lightbox).</li><li><strong>Estado inline y diferenciación visual de tarjetas finalizadas:</strong> el estado (<em>Estado: En ejecución / Finalizado</em>) ahora aparece junto al periodo y los proyectos finalizados presentan un color y borde diferenciados en la tarjeta.</li><li><strong>Nueva pestaña de ajustes 'Popup de Proyectos':</strong> panel exclusivo para configurar el tamaño/proporción/ajuste de la portada del popup, tamaño, grosor y color de títulos, subtítulos y texto, altura de logos y botón CTA del popup.</li><li><strong>Popovers de ODS con ícono y grosor normal (400):</strong> el popup interactivo de cada ODS ahora muestra su ícono/imagen correspondiente y usa grosor de fuente normal (400), igual que el subtítulo <em>Objetivos de Desarrollo Sostenible (ODS) Vinculados</em> en el popup del proyecto.</li></ul><h4>1.8.0</h4><ul><li>Biblioteca reutilizable de puntos de intervención, popover interactivo de ODS, colores configurables por Línea de Acción, región en vista Mapa y bloque institucional compacto.</li></ul>"
   }
 }
