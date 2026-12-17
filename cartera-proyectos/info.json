@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.6.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.7.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-16 23:32:00",
+  "last_updated": "2026-12-17 00:08:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante shortcode responsivo, filtros AJAX en tiempo real, vista interactiva en Mapa del Perú con alcance nacional y puntos de intervención, importación de texto limpio desde páginas, galería de fotos de referencia con Lightbox y trazabilidad de aliados y 17 ODS.</p>",
-    "changelog": "<h4>1.6.0</h4><ul><li><strong>Ajustes rediseñados y compactos por pestañas:</strong> 4 pestañas limpias (<em>General y Portada</em>, <em>Títulos y Botones</em>, <em>Íconos ODS</em> y <em>Seguridad y Datos</em>) con guardado unificado.</li><li><strong>Importador limpio desde página:</strong> ahora importa exclusivamente <em>título</em>, <em>descripción en texto plano limpio</em> y <em>enlace</em>.</li><li><strong>2 tarjetas por fila</strong> establecidas por defecto y <strong>tamaño estándar uniforme de portada</strong> tanto en tarjetas como en el popup.</li><li><strong>Alcance Nacional en el Mapa (ej. Perú):</strong> nueva casilla en la ficha del proyecto para resaltar todo el contorno del país en el mapa.</li><li><strong>Mejoras en la vista de Mapa:</strong> miniaturas más nítidas, etiqueta <em>X lugares de intervención</em> y botón <strong>VER PROYECTO</strong> en el popup de cada marcador enlazado directamente a la página del proyecto.</li></ul><h4>1.5.0</h4><ul><li>Mapa interactivo por selección de proyecto, importador desde páginas WP y galería de fotos de referencia con Lightbox.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante el shortcode [cartera_proyectos], filtros AJAX en tiempo real, vista interactiva en Mapa del Perú, contador de vistas y compartidos, galería de fotos de referencia y trazabilidad de aliados y 17 ODS.</p>",
+    "changelog": "<h4>1.7.0</h4><ul><li><strong>Listado enumerado de lugares en el Mapa:</strong> al seleccionar un proyecto con varios lugares de intervención, se despliega su lista numerada (1, 2, 3...) para volar directamente a cada marcador en el mapa.</li><li><strong>Múltiples lugares en la etiqueta de tarjeta:</strong> cuando un proyecto tiene 2 o más lugares de intervención, se muestran todos en su insignia de ubicación.</li><li><strong>Configuración centralizada en Ajustes:</strong> filas/columnas, mostrar filtros y orden (<code>ASC</code> / <code>DESC</code>) se configuran desde Ajustes Generales; el shortcode se simplifica a <code>[cartera_proyectos]</code>.</li><li><strong>Rótulo visible:</strong> agregado el texto <em>Filtrar por Líneas de acción</em> sobre las píldoras del filtro.</li><li><strong>Botón Compartir y Vistas minimalistas:</strong> ícono y contador de vistas + botón compartir con contador en tarjetas y popup.</li><li><strong>Importador de descripción breve sin shortcodes:</strong> limpia completamente shortcodes y código de maquetadores, extrayendo un resumen breve y limpio del proyecto.</li><li><strong>Popup más compacto y plural automático:</strong> diseño más compacto y etiqueta dinámica <strong>EJECUTORES</strong> cuando hay más de un ejecutor.</li></ul><h4>1.6.0</h4><ul><li>Ajustes compactos por pestañas, importador de texto limpio, 2 columnas por defecto, portada estándar, alcance nacional Perú y botón VER PROYECTO en marcadores del mapa.</li></ul>"
   }
 }
