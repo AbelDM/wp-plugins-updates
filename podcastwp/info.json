@@ -1,20 +1,20 @@
 {
   "name": "PodcastWP",
   "slug": "podcastwp",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "author": "<a href=\"https://wa.me/51994447715?text=Hola%20Abel,%20necesito%20soporte%20con%20el%20plugin%20PodcastWP\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/PodcastWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.10.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.11.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 14:45:00",
+  "last_updated": "2026-12-20 15:00:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/PodcastWP/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Soporta modo Podcast dedicado (Fecha de emisión + Temporada y Episodio en tarjeta), configuración global e individual de Playlists con paginación numérica, buscador amplio insensible a tildes, filtro por Año de Lanzamiento, botón <em>Limpiar filtros</em>, etiqueta automática/manual <strong>NUEVO</strong>, botón <em>Reproducir todo</em> personalizable, video de YouTube en popup Lightbox, autocompletado de créditos, listas de múltiples intérpretes y coros con chips clicables, campos personalizados en Detalles, controles Repetir / -10s / +10s / velocidad cíclica, Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir con íconos oficiales SVG y contadores en tiempo real.</p>",
-    "installation": "<ol><li>Sube <code>podcastwp-1.10.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Configura los estilos globales en <strong>PodcastWP &gt; Ajustes &gt; Playlists</strong> y crea tus audios o playlists.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
-    "changelog": "<h4>1.10.0</h4><ul><li><strong>Opción &quot;Marcar este audio como Podcast&quot;:</strong> Al marcarla en <em>Detalles del Audio</em>, el campo <em>Año de lanzamiento</em> cambia automáticamente a <em>Fecha de emisión</em> (selector de fecha completo), se actualiza su etiqueta en la tarjeta y en Detalles, y se mantiene sincronizado el año para los filtros.</li><li><strong>Temporada y Episodio visibles en la tarjeta:</strong> Cuando un audio está marcado como Podcast, muestra un badge dedicado (ej. <code>Temp. 1 · Ep. 5</code>) directamente en la tarjeta y en la cabecera de Detalles.</li></ul><h4>1.9.1</h4><ul><li>Corrección del orden inicial de Playlists, buscador primero y más ancho y botón <em>Limpiar filtros</em>.</li></ul>"
+    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios y podcasts para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye modo Podcast completo (Fecha de emisión, Temporada y Episodio en tarjeta, Conducción con organización y chips de 1 clic, Temas, Invitados, Corresponsales, Entrevistas y Material usado en listas), Playlists con paginación numérica y filtros avanzados, video de YouTube en popup Lightbox, controles Repetir / -10s / +10s / velocidad cíclica, Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir con íconos oficiales SVG y contadores en tiempo real.</p>",
+    "installation": "<ol><li>Sube <code>podcastwp-1.11.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Configura los estilos globales en <strong>PodcastWP &gt; Ajustes &gt; Playlists</strong> y crea tus audios o playlists.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
+    "changelog": "<h4>1.11.0</h4><ul><li><strong>Ficha editorial completa para Podcasts:</strong> Al marcar un audio como Podcast en <em>Detalles del Audio</em>, se despliega el bloque dedicado con: <em>Conducción</em> (múltiples personas con organización + chips clicables para añadir con un clic), <em>Temas</em>, <em>Invitados</em> (con chips clicables), <em>Corresponsal / Corresponsales</em> (con chips clicables), <em>Entrevistas</em> y <em>Material usado en la realización del podcast</em> (canciones, spots, etc.).</li><li><strong>Visualización en listas y búsqueda instantánea:</strong> Todos los campos múltiples del Podcast se renderizan automáticamente como listas con viñetas en la ventana de Detalles y son buscables desde el cuadro de búsqueda.</li></ul><h4>1.10.0</h4><ul><li>Opción <em>Marcar como Podcast</em>, campo <em>Fecha de emisión</em> y badge de Temporada y Episodio en la tarjeta.</li></ul>"
   }
 }
