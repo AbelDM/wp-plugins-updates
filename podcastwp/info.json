@@ -1,20 +1,20 @@
 {
   "name": "PodcastWP",
   "slug": "podcastwp",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "author": "<a href=\"https://wa.me/51994447715?text=Hola%20Abel,%20necesito%20soporte%20con%20el%20plugin%20PodcastWP\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/PodcastWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.8.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.8.2.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 13:10:00",
+  "last_updated": "2026-12-20 13:30:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/PodcastWP/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye configuración global e individual de Playlists, etiqueta automática/manual <strong>NUEVO</strong> para lanzamientos recientes, botón <em>Reproducir todo</em> personalizable, barra de búsqueda amplia en la portada de Playlist, ordenamiento por fecha de publicación/año/alfabético, video de YouTube en popup Lightbox, autocompletado de créditos, lista de múltiples intérpretes, controles Repetir / -10s / +10s / velocidad cíclica, Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir en redes sociales y contadores en tiempo real.</p>",
-    "installation": "<ol><li>Sube <code>podcastwp-1.8.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Configura los estilos globales en <strong>PodcastWP &gt; Ajustes &gt; Playlists</strong> y crea tus audios o playlists.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
-    "changelog": "<h4>1.8.1</h4><ul><li><strong>Buscador de Playlist mucho más ancho en ordenador:</strong> Reforzado con <code>flex: 1 1 340px !important</code>, <code>min-width: 260px !important</code> y <code>width: 100% !important</code> en el input para evitar que el tema lo encoja frente a los desplegables compactos.</li><li><strong>Ordenar por Fecha de publicación:</strong> Añadidas las opciones <em>Fecha de publicación (más reciente)</em> y <em>Fecha de publicación (más antiguo)</em> en Ajustes Globales de Playlists, editor individual de Playlist y selector de orden en vivo.</li></ul><h4>1.8.0</h4><ul><li>Configuración global de Playlists, botón <em>Reproducir todo</em> personalizable y etiqueta automática/manual <em>NUEVO</em>.</li></ul>"
+    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye configuración global e individual de Playlists, etiqueta automática/manual <strong>NUEVO</strong> para lanzamientos recientes, botón <em>Reproducir todo</em> personalizable, barra de búsqueda amplia en la portada de Playlist, ordenamiento por fecha de publicación/año/alfabético, video de YouTube en popup Lightbox, autocompletado de créditos, listas de múltiples intérpretes y coros con chips clicables, controles Repetir / -10s / +10s / velocidad cíclica, Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir en redes sociales y contadores en tiempo real.</p>",
+    "installation": "<ol><li>Sube <code>podcastwp-1.8.2.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Configura los estilos globales en <strong>PodcastWP &gt; Ajustes &gt; Playlists</strong> y crea tus audios o playlists.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
+    "changelog": "<h4>1.8.2</h4><ul><li><strong>Título claro en el popup de YouTube:</strong> Forzado en blanco nítido (<code>#ffffff !important</code>) sobre la cabecera oscura del modal para evitar que el color de <code>h3</code> del tema lo oscurezca.</li><li><strong>Campo &quot;Coro o Coros&quot; en Detalles del Audio:</strong> Mismo comportamiento que Intérpretes: campo multilínea, chips clicables con nombres usados anteriormente para añadir con un clic y visualización automática en lista con viñetas en Detalles cuando hay varios integrantes.</li></ul><h4>1.8.1</h4><ul><li>Buscador de Playlist más ancho en ordenador y ordenamiento por Fecha de publicación.</li></ul>"
   }
 }
