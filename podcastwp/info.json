@@ -1,0 +1,17 @@
+{
+  "name": "PodcastWP",
+  "slug": "podcastwp",
+  "version": "1.0.0",
+  "author": "<a href=\"https://wa.me/51994447715?text=Hola%20Abel,%20necesito%20soporte%20con%20el%20plugin%20PodcastWP\">Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/PodcastWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.0.0.zip",
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "8.2",
+  "last_updated": "2026-12-20 01:55:00",
+  "sections": {
+    "description": "<p><strong>PodcastWP</strong> es un plugin profesional, seguro, modular y rápido para WordPress (PHP 8.2+) con reproductor estilo Spotify para Podcasts, Música, Audiolibros, Entrevistas y Campañas. Soporta Biblioteca de Medios y enlaces públicos de Google Drive (con fallback híbrido automático a iframe /preview), Waveform local en Canvas HTML5, Letra/Transcripción, Campos Personalizados Dinámicos sin ACF, Mini-reproductor flotante (Sticky Player), filtros AJAX instantáneos, descargas seguras, compartir en redes sociales sin scripts externos, Analítica local con exportación CSV, Schema JSON-LD y Feed RSS 2.0 + iTunes.</p>",
+    "installation": "<ol><li>Sube <code>podcastwp-1.0.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Añade tus audios en <strong>PodcastWP &gt; Añadir nuevo</strong> (archivo local o enlace público de Google Drive).</li><li>Inserta <code>[podcastwp]</code> o el bloque de Gutenberg <strong>PodcastWP — Reproductor</strong> en cualquier página.</li></ol>",
+    "changelog": "<h4>1.0.0</h4><ul><li><strong>Lanzamiento inicial:</strong> Arquitectura OOP + PSR-4 nativo sin Composer, CPT <code>pwp_audio</code> y taxonomías pre-cargadas.</li><li><strong>Metabox con 4 pestañas:</strong> Archivo Local (Media Library con auto-detección de duración) + Google Drive (con fallback automático a iframe <code>/preview</code>), Detalles con marcas de tiempo clicables, Letra/Transcripción y Campos Personalizados Dinámicos sin ACF.</li><li><strong>Reproductor estilo Spotify:</strong> Waveform Canvas HTML5 local, vistas Grid/Lista/Compacto, filtros AJAX, Drawer de Detalles/Letra, Sticky Player, atajos de teclado, descargas seguras (anti Path Traversal) y compartir en redes sociales.</li><li><strong>Analítica, SEO y RSS:</strong> Tabla <code>pwp_analytics</code> con exportación CSV, Schema JSON-LD (<code>PodcastEpisode</code> / <code>MusicRecording</code>), Feed RSS 2.0 + iTunes y actualizaciones automáticas desde GitHub.</li></ul>"
+  }
+}
