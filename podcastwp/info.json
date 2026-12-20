@@ -1,20 +1,20 @@
 {
   "name": "PodcastWP",
   "slug": "podcastwp",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "author": "<a href=\"https://wa.me/51994447715?text=Hola%20Abel,%20necesito%20soporte%20con%20el%20plugin%20PodcastWP\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/PodcastWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.5.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.5.2.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 11:52:00",
+  "last_updated": "2026-12-20 12:00:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/PodcastWP/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye filtros configurables, Playlists (subida en grupo o enlaces de Google Drive), autocompletado de créditos guardados, lista automática de múltiples intérpretes, enlace opcional de YouTube, controles Repetir / -10s / +10s, tipografía configurable del título, columnas personalizables (1 a 6), Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir en redes sociales y contadores en tiempo real.</p>",
-    "installation": "<ol><li>Sube <code>podcastwp-1.5.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Crea audios en <strong>PodcastWP &gt; Añadir nuevo</strong> o arma listas en <strong>PodcastWP &gt; Playlists</strong>.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
-    "changelog": "<h4>1.5.1</h4><ul><li><strong>Selector de velocidad compacto y alineado:</strong> Reducido a 26 px de alto y máximo 56 px de ancho con reset estricto para no heredar tamaños de <code>&lt;select&gt;</code> del tema, perfectamente alineado con los botones <code>-10s</code>, <code>+10s</code>, Repetir y Silenciar.</li></ul><h4>1.5.0</h4><ul><li>Responsive móvil/tablet, estética moderna de tarjetas e íconos SVG, filtros configurables, autocompletado de detalles guardados, lista de múltiples intérpretes y cabecera solo con Autor / Compositor.</li></ul>"
+    "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye filtros configurables, Playlists (subida en grupo o enlaces de Google Drive), autocompletado de créditos guardados, lista automática de múltiples intérpretes, enlace opcional de YouTube, controles Repetir / -10s / +10s / velocidad cíclica compacta, tipografía configurable del título, columnas personalizables (1 a 6), Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir en redes sociales y contadores en tiempo real.</p>",
+    "installation": "<ol><li>Sube <code>podcastwp-1.5.2.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Crea audios en <strong>PodcastWP &gt; Añadir nuevo</strong> o arma listas en <strong>PodcastWP &gt; Playlists</strong>.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
+    "changelog": "<h4>1.5.2</h4><ul><li><strong>Botón de velocidad ultra compacto ajustado al texto:</strong> Reemplazado el desplegable ancho por un botón cíclico (<code>1x</code> → <code>1.25x</code> → <code>1.5x</code> → <code>2x</code> → <code>0.75x</code>) que ocupa exactamente el ancho de su texto y no hereda estilos de <code>&lt;select&gt;</code> del tema.</li><li><strong>Botón Compartir unificado con su contador:</strong> El ícono de compartir con su contador en tiempo real ahora es directamente el botón interactivo (alineado a la derecha en la barra de métricas), eliminando el botón duplicado y liberando espacio en la tarjeta.</li></ul><h4>1.5.1</h4><ul><li>Alineación de altura de controles en la tarjeta.</li></ul><h4>1.5.0</h4><ul><li>Responsive móvil/tablet, estética moderna, filtros configurables, autocompletado de detalles guardados, lista de intérpretes y cabecera solo con Autor / Compositor.</li></ul>"
   }
 }
