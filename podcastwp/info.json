@@ -1,20 +1,20 @@
 {
   "name": "PodcastWP",
   "slug": "podcastwp",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "author": "<a href=\"https://wa.me/51994447715?text=Hola%20Abel,%20necesito%20soporte%20con%20el%20plugin%20PodcastWP\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/PodcastWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.5.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/podcastwp/podcastwp-1.5.1.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 11:45:00",
+  "last_updated": "2026-12-20 11:52:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/PodcastWP/main/assets/images/plugin-icon.svg"
   },
   "sections": {
     "description": "<p><strong>PodcastWP</strong> es una galería profesional, moderna y 100% responsive de audios para WordPress (PHP 8.2+) manejada exclusivamente por <strong>shortcodes</strong> sin afectar al tema instalado. Incluye filtros configurables, Playlists (subida en grupo o enlaces de Google Drive), autocompletado de créditos guardados, lista automática de múltiples intérpretes, enlace opcional de YouTube, controles Repetir / -10s / +10s, tipografía configurable del título, columnas personalizables (1 a 6), Waveform local, Letra compacta, Sticky Player, descargas seguras, compartir en redes sociales y contadores en tiempo real.</p>",
-    "installation": "<ol><li>Sube <code>podcastwp-1.5.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Crea audios en <strong>PodcastWP &gt; Añadir nuevo</strong> o arma listas en <strong>PodcastWP &gt; Playlists</strong>.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
-    "changelog": "<h4>1.5.0</h4><ul><li><strong>Responsive completo para móviles y tablets:</strong> Filtros desplazables horizontalmente en móvil, controles apilables, botones táctiles amplios, Sticky Player compacto y Drawer de ancho completo en móvil.</li><li><strong>Estética renovada de tarjetas, botones e íconos:</strong> Elevación suave al pasar el cursor, efecto glassmorphism en badges, animación de pulso al reproducir, cápsula de controles e íconos SVG minimalistas para todas las métricas.</li><li><strong>Filtros configurables:</strong> Nuevos toggles en <em>PodcastWP &gt; Ajustes &gt; General</em> para activar o desactivar independientemente el filtro de Tipos, desplegable de Campañas, buscador y selector de vista.</li><li><strong>Autocompletado de detalles guardados:</strong> Sugerencias automáticas (<code>datalist</code>) con valores usados en audios anteriores para Autor, Producción, Realización, Técnico en Sonido, Edición, Grabado en, Lugar, Apoyo, Auspicio, Colaboración y Derechos, además de chips clicables para Intérpretes previos.</li><li><strong>Múltiples intérpretes en lista:</strong> Campo multilínea para Intérpretes que se renderiza automáticamente como lista con viñetas en Detalles cuando hay más de uno.</li><li><strong>Solo Autor / Compositor en cabecera:</strong> Tanto en la tarjeta como en la cabecera de Detalles se muestra únicamente <em>Autor / Compositor</em> (y los intérpretes quedan ordenados en su propia sección de Detalles).</li></ul><h4>1.4.0</h4><ul><li>Badge de año, enlace opcional a YouTube, créditos completos, selector sincronizado de Campañas, controles Repetir / -10s / +10s, tipografía configurable del título y letra compacta.</li></ul>"
+    "installation": "<ol><li>Sube <code>podcastwp-1.5.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>PodcastWP</strong>.</li><li>Crea audios en <strong>PodcastWP &gt; Añadir nuevo</strong> o arma listas en <strong>PodcastWP &gt; Playlists</strong>.</li><li>Inserta <code>[podcastwp]</code>, <code>[podcastwp columnas=\"4\"]</code> o <code>[podcastwp playlist=\"ID\"]</code> en cualquier página.</li></ol>",
+    "changelog": "<h4>1.5.1</h4><ul><li><strong>Selector de velocidad compacto y alineado:</strong> Reducido a 26 px de alto y máximo 56 px de ancho con reset estricto para no heredar tamaños de <code>&lt;select&gt;</code> del tema, perfectamente alineado con los botones <code>-10s</code>, <code>+10s</code>, Repetir y Silenciar.</li></ul><h4>1.5.0</h4><ul><li>Responsive móvil/tablet, estética moderna de tarjetas e íconos SVG, filtros configurables, autocompletado de detalles guardados, lista de múltiples intérpretes y cabecera solo con Autor / Compositor.</li></ul>"
   }
 }
