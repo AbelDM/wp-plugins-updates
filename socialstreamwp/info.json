@@ -8,7 +8,7 @@
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 20:10:00",
+  "last_updated": "2026-12-20 20:19:00",
   "sections": {
     "description": "<p>Plugin profesional y modular para WordPress (PHP 8.2+, arquitectura OOP PSR-4) para gestionar y mostrar transmisiones en vivo de <strong>YouTube Live</strong>, <strong>Facebook Live</strong> y <strong>TikTok Live</strong> con detección automática vía YouTube Data API v3, barra flotante responsiva Mobile-First, cuenta regresiva y actualizaciones automáticas desde GitHub.</p>",
     "installation": "<ol><li>Sube <code>socialstreamwp-1.0.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>SocialStreamWP</strong>.</li><li>Configura tu transmisión, colores y detección automática en el menú <strong>En Vivo</strong> y añade <code>[socialstreamwp]</code>, <code>[socialstreamwp_status]</code> o <code>[socialstreamwp_countdown]</code> donde desees.</li></ol>",
