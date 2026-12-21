@@ -1,17 +1,17 @@
 {
   "name": "SocialStreamWP",
   "slug": "socialstreamwp",
-  "version": "1.0.0",
-  "author": "<a href=\"https://github.com/AbelDM\">Abel Daza (WhatsApp: +51 994447715)</a>",
+  "version": "1.0.1",
+  "author": "<a href=\"https://github.com/AbelDM\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/SocialStreamWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/socialstreamwp/socialstreamwp-1.0.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/socialstreamwp/socialstreamwp-1.0.1.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-20 20:19:00",
+  "last_updated": "2026-12-20 21:38:00",
   "sections": {
     "description": "<p>Plugin profesional y modular para WordPress (PHP 8.2+, arquitectura OOP PSR-4) para gestionar y mostrar transmisiones en vivo de <strong>YouTube Live</strong>, <strong>Facebook Live</strong> y <strong>TikTok Live</strong> con detección automática vía YouTube Data API v3, barra flotante responsiva Mobile-First, cuenta regresiva y actualizaciones automáticas desde GitHub.</p>",
-    "installation": "<ol><li>Sube <code>socialstreamwp-1.0.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>SocialStreamWP</strong>.</li><li>Configura tu transmisión, colores y detección automática en el menú <strong>En Vivo</strong> y añade <code>[socialstreamwp]</code>, <code>[socialstreamwp_status]</code> o <code>[socialstreamwp_countdown]</code> donde desees.</li></ol>",
-    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>SocialStreamWP</strong> con arquitectura PSR-4 nativa sin Composer.</li><li>Soporte multiplataforma: YouTube Live (16:9 + youtube-nocookie + chat opcional), Facebook Live (Embed oficial) y TikTok Live (tarjeta visual premium).</li><li>Integración con YouTube Data API v3 con cifrado OpenSSL (AES-256-CBC + HMAC-SHA256), transients y WP-Cron configurable.</li><li>Panel de administración moderno de 4 pestañas, barra flotante fija con soporte admin-bar y safe-area, cuenta regresiva con <code>wp_timezone()</code> y auto-actualizador nativo desde GitHub.</li></ul>"
+    "installation": "<ol><li>Sube <code>socialstreamwp-1.0.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>SocialStreamWP</strong>.</li><li>Configura tu transmisión, colores y detección automática en el menú <strong>En Vivo</strong> y añade <code>[socialstreamwp]</code>, <code>[socialstreamwp_status]</code> o <code>[socialstreamwp_countdown]</code> donde desees.</li></ol>",
+    "changelog": "<h4>1.0.1</h4><ul><li>Añadido enlace directo <strong>Buscar actualización</strong> en la lista de plugins instalados de WordPress (<code>plugins.php</code>) con aviso inmediato de estado y recarga del transient nativo de actualizaciones.</li><li>Limpieza del campo <em>Por</em> en la cabecera del plugin (solo <strong>Abel Daza</strong>) y nueva tarjeta dedicada de <strong>Autor y Soporte</strong> con enlace directo a WhatsApp en la pestaña de Actualizaciones.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>SocialStreamWP</strong> con arquitectura PSR-4 nativa sin Composer, soporte YouTube/Facebook/TikTok Live, YouTube Data API v3 cifrada con OpenSSL, barra flotante Mobile-First y cuenta regresiva.</li></ul>"
   }
 }
