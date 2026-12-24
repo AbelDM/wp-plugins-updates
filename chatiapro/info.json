@@ -1,0 +1,16 @@
+{
+  "name": "ChatIA Pro",
+  "slug": "chatiapro",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/ChatIA-Pro",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/chatiapro/chatiapro-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.1",
+  "last_updated": "2026-12-24 18:50:33",
+  "sections": {
+    "description": "<p>Asistente inteligente híbrido (RAG local en español + IA con capa gratuita) para consultas sobre INFANT Perú, instrumentos jurídicos de infancia y adolescencia, proyectos de ley, dictámenes, investigaciones, tesis y contenido público de WordPress.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Versión 1.0.0 de ChatIA Pro publicada para auto-actualización desde GitHub.</li></ul>"
+  }
+}
