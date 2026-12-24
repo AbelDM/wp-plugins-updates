@@ -1,16 +1,16 @@
 {
   "name": "ChatIA Pro",
   "slug": "chatiapro",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/ChatIA-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/chatiapro/chatiapro-1.0.2.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/chatiapro/chatiapro-1.1.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-24 19:51:19",
+  "last_updated": "2026-12-24 20:05:40",
   "sections": {
     "description": "<p>Asistente inteligente híbrido (RAG local en español + IA con capa gratuita) para consultas sobre INFANT Perú, instrumentos jurídicos de infancia y adolescencia, proyectos de ley, dictámenes, investigaciones, tesis y contenido público de WordPress.</p>",
-    "changelog": "<h4>1.0.2</h4><ul><li>Corregido el error &laquo;Tu sesión de consulta expiró&raquo; para visitantes no logueados y páginas cacheadas eliminando la dependencia de <code>wp_nonce</code> en el endpoint público <code>/wp-json/ciap/v1/chat</code>.</li><li>Añadida validación de cabeceras <code>Origin</code>/<code>Referer</code> del mismo dominio (<code>home_url()</code> / <code>site_url()</code>) junto con el campo honeypot anti-spam y el Rate Limiter por IP hasheada.</li><li>Mantenidos intactos <code>wp_nonce</code> y <code>current_user_can('manage_options')</code> en todas las acciones administrativas y AJAX del panel.</li></ul><h4>1.0.1</h4><ul><li>Actualizado el modelo por defecto de Google Gemini a <code>gemini-3.5-flash-lite</code>, añadida opción <code>gemini-3.8-flash</code> y campo editable de modelo personalizado.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial completo de ChatIA Pro.</li></ul>"
+    "changelog": "<h4>1.1.0</h4><ul><li>Personalización completa desde WordPress de todos los textos visibles, íconos (presets SVG o URL personalizada para botón y avatar), tipografía (familia de fuente, tamaño, grosor y colores de texto) y cajas (fondos, burbujas de usuario/asistente, bordes, radios, ancho, tamaño del botón y sombras).</li><li>Nuevo enfoque y tono conversacional cercano (como charla entre dos personas) centrado en infancias y adolescencias del Perú y América Latina, aclarando que el asistente es informativo y no especialista en leyes.</li></ul><h4>1.0.2</h4><ul><li>Corregido el error de sesión expirada para visitantes no logueados y páginas cacheadas mediante validación de origen/referer.</li></ul><h4>1.0.1</h4><ul><li>Modelos Gemini actualizados a <code>gemini-3.5-flash-lite</code> y <code>gemini-3.8-flash</code> + campo editable de modelo personalizado.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial completo de ChatIA Pro.</li></ul>"
   }
 }
