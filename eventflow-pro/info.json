@@ -1,0 +1,16 @@
+{
+  "name": "EventFlow Pro",
+  "slug": "eventflow-pro",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/EventFlow-Pro",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.2",
+  "last_updated": "2026-12-25 02:22:00",
+  "sections": {
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 27 módulos activables: vistas avanzadas (FullCal, Weekly, Daily, Yearly, Tile, Slider, Map con OpenStreetMap/Leaflet), Tickets WooCommerce, Bookings por franjas, Dynamic Pricing, Seat Map, tickets PDF + QR, Check-ins QR en vivo, RSVP + Waitlist + Invitees + Points, Action User, Wishlist, Polls, Speakers &amp; Schedule, Photos Plus, Countdown, Quickly Editor, Traductor 3 idiomas, REST API v1, Schema JSON-LD y AI Assist.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial empresarial de EventFlow Pro con arquitectura modular PSR-4 (PHP 8.2+).</li><li>9 tablas SQL custom optimizadas, CPT <code>efp_event</code> y 4 taxonomías con metadatos propios.</li><li>Diseñador Drag &amp; Drop de EventTop/EventCard, traductor integrado para 3 idiomas (L1/L2/L3) y generador interactivo de shortcodes + bloque Gutenberg.</li><li>8 vistas de calendario + Filters Plus AJAX + motor de zonas horarias locales (<code>Intl.DateTimeFormat</code>).</li><li>Ecosistema completo de Ticketing WooCommerce, Bookings, Dynamic Pricing, Seat Map, PDFer + QR, Check-ins QR, RSVP + Waitlist + Invitees + Points, Action User, Wishlist, Polls, Speakers &amp; Schedule, Photos Plus, Countdown, Quickly, REST API v1, Schema JSON-LD y AI Assist.</li></ul>"
+  }
+}
