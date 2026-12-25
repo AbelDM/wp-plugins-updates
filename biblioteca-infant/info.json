@@ -1,19 +1,19 @@
 {
   "name": "Biblioteca INFANT",
   "slug": "biblioteca-infant",
-  "version": "2.21.1",
+  "version": "2.21.2",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/biblioteca_infant_plugin_wp",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.21.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/biblioteca-infant/biblioteca-infant-2.21.2.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-25 15:36:00",
+  "last_updated": "2026-12-25 16:02:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/biblioteca_infant_plugin_wp/main/assets/images/plugin-icon.svg"
   },
   "sections": {
     "description": "<p>Catálogo editorial digital y repositorio autónomo de publicaciones de INFANT con pop-up de opciones de descarga, exportación de Ficha Bibliográfica en Excel/PDF, control de stock, seguridad reforzada para publicaciones de pago y lector PDF.js.</p>",
-    "changelog": "<h4>2.21.1</h4><ul><li>Botón de cerrar (×) del pop-up de Ficha Bibliográfica reubicado fuera de la esquina superior derecha para no cubrir ningún contenido ni los botones Excel/PDF.</li><li>Nuevo enlace y botón directo Buscar actualizaciones en la lista de plugins de WordPress y en Biblioteca INFANT → Acerca del Plugin para comprobar nuevas versiones al instante.</li></ul>"
+    "changelog": "<h4>2.21.2</h4><ul><li>Botones de descarga Excel y PDF ubicados inmediatamente al costado del título del pop-up de Ficha Bibliográfica (alineados a la izquierda, totalmente alejados del botón de cerrar).</li></ul>"
   }
 }
