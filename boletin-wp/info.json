@@ -1,11 +1,11 @@
 {
   "name": "Boletin WP",
   "slug": "boletin-wp",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/BoletinWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-wp/boletin-wp-2.3.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-wp/boletin-wp-2.4.0.zip",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-128x128.png",
     "2x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-256x256.png",
@@ -14,10 +14,10 @@
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "7.4",
-  "last_updated": "2026-12-27 15:48:00",
+  "last_updated": "2026-12-27 16:05:00",
   "sections": {
-    "description": "<p><strong>Boletin WP</strong> es una suite todo-en-uno para WordPress: Constructor Visual de Formularios Drag &amp; Drop + Diseñador Visual de Boletín con vista previa en vivo + Boletín Automático de Entradas por WP-Cron.</p>",
-    "installation": "<ol><li>Haz clic en <strong>Buscar actualizaciones</strong> en la lista de Plugins o sube <code>boletin-wp-2.3.0.zip</code>.</li></ol>",
-    "changelog": "<h4>2.3.0</h4><ul><li><strong>Íconos visibles en Opción Múltiple y Casillas:</strong> controles visuales propios (círculo con punto central para Opción Múltiple y cuadro con check ✓ para Casillas) con resaltado de tarjeta al seleccionarse, inmunes a resets de temas de WordPress.</li><li><strong>Opción \"Otro\" en Casillas:</strong> al marcar \"Otro\" aparece automáticamente un campo de texto para que el usuario escriba su respuesta personalizada (configurable y editable desde el Constructor Visual).</li></ul><h4>2.2.0</h4><ul><li>Diseñador Visual de Boletín con vista previa en vivo (Escritorio y Móvil) y envío de prueba.</li></ul><h4>2.1.0</h4><ul><li>Opciones de visibilidad de título/etiquetas, tipografía, colores hover y 5 animaciones CSS.</li></ul>"
+    "description": "<p><strong>Boletin WP</strong> es una suite todo-en-uno para WordPress: Constructor Visual de Formularios Drag &amp; Drop + Diseñador Visual de Boletín con vista previa en vivo + Boletín Automático Multi-Contenido (Entradas, Eventos, Convocatorias de Trabajo, Audios y cualquier CPT).</p>",
+    "installation": "<ol><li>Haz clic en <strong>Buscar actualizaciones</strong> en la lista de Plugins o sube <code>boletin-wp-2.4.0.zip</code>.</li><li>En <strong>Boletin WP &rarr; Configuración</strong> marca los tipos de contenido (Eventos, Convocatorias, Audios, Entradas) que deseas enviar automáticamente.</li><li>En <strong>Boletin WP &rarr; Diseñador de Boletín</strong> ajusta el tamaño del logo, título, descripción y previsualiza cualquier contenido real.</li></ol>",
+    "changelog": "<h4>2.4.0</h4><ul><li><strong>Soporte Multi-Contenido (CPTs):</strong> autodetección de todos los tipos de contenido públicos en Configuración (Entradas, Eventos, Convocatorias de Trabajo, Audios/Podcasts, Publicaciones) con envío automático, metabox en cada editor, insignia visual de tipo en el correo, selector multi-tipo en la vista previa y filtro extensible <code>bexp_email_extra_meta</code>.</li><li><strong>Diseñador de Boletín mejorado:</strong> control de tamaño del logo (px), título y descripción personalizados en la cabecera con edición independiente de color, tamaño (px) y grosor (400–800) y vista previa en vivo.</li></ul><h4>2.3.0</h4><ul><li>Íconos propios siempre visibles en Opción múltiple y Casillas + opción \"Otro\" con campo de texto en Casillas.</li></ul><h4>2.2.0</h4><ul><li>Diseñador Visual de Boletín con vista previa en vivo (Escritorio y Móvil) y envío de prueba.</li></ul>"
   }
 }
