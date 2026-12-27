@@ -1,18 +1,18 @@
 {
   "name": "Boletín Express",
   "slug": "boletin-express",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/BoletinWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-1.0.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-1.1.0.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-26 18:50:00",
+  "last_updated": "2026-12-26 19:00:00",
   "sections": {
-    "description": "<p>Boletín Express es un plugin autónomo, ligero y seguro de WordPress (PHP 8.1+) para capturar suscriptores con Nombre y Correo electrónico y enviar automáticamente las nuevas publicaciones mediante cola WP-Cron.</p>",
-    "installation": "<ol><li>Sube el archivo <code>boletin-express-1.0.0.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletín Express</strong>.</li><li>Inserta el shortcode <code>[boletin_express]</code> o el bloque de Gutenberg <strong>Boletín Express</strong> en cualquier página o entrada.</li></ol>",
-    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial (Fase 1): arquitectura modular PSR-4 nativa sin dependencias de Composer.</li><li>Tablas personalizadas <code>bexp_subscribers</code> y <code>bexp_queue</code> creadas con <code>dbDelta()</code>.</li><li>Shortcode <code>[boletin_express]</code> y bloque dinámico de Gutenberg con envío AJAX, honeypot, límite por IP y soporte para doble opt-in.</li><li>Confirmación y cancelación de suscripción en 1 clic mediante token seguro.</li><li>Sistema de auto-actualización conectado a GitHub.</li></ul>"
+    "description": "<p>Boletín Express es un plugin autónomo, ligero y seguro de WordPress (PHP 8.1+) para capturar suscriptores con Nombre y Correo electrónico, enviar automáticamente cada nueva entrada mediante cola WP-Cron e importar/exportar listas en CSV, JSON y TXT.</p>",
+    "installation": "<ol><li>Sube el archivo <code>boletin-express-1.1.0.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletín Express</strong>.</li><li>Configura el color de acento, doble opt-in, categorías y tamaño del lote en el menú <strong>Boletín Express</strong>.</li><li>Inserta el shortcode <code>[boletin_express]</code> o el bloque de Gutenberg <strong>Boletín Express</strong> en cualquier página o entrada.</li></ol>",
+    "changelog": "<h4>1.1.0</h4><ul><li><strong>Fase 2:</strong> Automatización al publicar entradas (<code>transition_post_status</code>), protección anti-reenvío (<code>_bexp_sent_to_newsletter</code>), filtro de categorías incluidas/excluidas, cola WP-Cron por lotes con bloqueo anti-concurrencia y metabox lateral con envío de prueba AJAX.</li><li><strong>Fase 3:</strong> Plantilla HTML responsive compatible con Gmail, Outlook (VML) y móviles, logo personalizable, cabeceras <code>List-Unsubscribe</code> y cancelación en 1 clic.</li><li><strong>Fase 4:</strong> Panel de administración completo con 5 pestañas: Suscriptores (búsqueda, filtros, alta manual y acciones masivas), Importar/Exportar (CSV con vista previa y mapeo, texto Copy/Paste, plantilla de ejemplo y exportación CSV UTF-8 BOM / JSON / TXT), Cola de envíos, Configuración y Actualizaciones.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial (Fase 1): arquitectura modular PSR-4 nativa, tablas <code>bexp_subscribers</code> y <code>bexp_queue</code>, shortcode <code>[boletin_express]</code>, bloque Gutenberg, AJAX con honeypot y rate-limit por IP, doble opt-in y GitHub Updater.</li></ul>"
   }
 }
