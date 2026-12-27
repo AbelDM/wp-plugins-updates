@@ -1,18 +1,23 @@
 {
-  "name": "Boletín Express",
+  "name": "Boletin WP",
   "slug": "boletin-express",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/BoletinWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-1.1.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-1.2.0.zip",
+  "icons": {
+    "1x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-128x128.png",
+    "2x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-256x256.png",
+    "svg": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon.svg"
+  },
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-26 19:00:00",
+  "last_updated": "2026-12-26 19:16:00",
   "sections": {
-    "description": "<p>Boletín Express es un plugin autónomo, ligero y seguro de WordPress (PHP 8.1+) para capturar suscriptores con Nombre y Correo electrónico, enviar automáticamente cada nueva entrada mediante cola WP-Cron e importar/exportar listas en CSV, JSON y TXT.</p>",
-    "installation": "<ol><li>Sube el archivo <code>boletin-express-1.1.0.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletín Express</strong>.</li><li>Configura el color de acento, doble opt-in, categorías y tamaño del lote en el menú <strong>Boletín Express</strong>.</li><li>Inserta el shortcode <code>[boletin_express]</code> o el bloque de Gutenberg <strong>Boletín Express</strong> en cualquier página o entrada.</li></ol>",
-    "changelog": "<h4>1.1.0</h4><ul><li><strong>Fase 2:</strong> Automatización al publicar entradas (<code>transition_post_status</code>), protección anti-reenvío (<code>_bexp_sent_to_newsletter</code>), filtro de categorías incluidas/excluidas, cola WP-Cron por lotes con bloqueo anti-concurrencia y metabox lateral con envío de prueba AJAX.</li><li><strong>Fase 3:</strong> Plantilla HTML responsive compatible con Gmail, Outlook (VML) y móviles, logo personalizable, cabeceras <code>List-Unsubscribe</code> y cancelación en 1 clic.</li><li><strong>Fase 4:</strong> Panel de administración completo con 5 pestañas: Suscriptores (búsqueda, filtros, alta manual y acciones masivas), Importar/Exportar (CSV con vista previa y mapeo, texto Copy/Paste, plantilla de ejemplo y exportación CSV UTF-8 BOM / JSON / TXT), Cola de envíos, Configuración y Actualizaciones.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial (Fase 1): arquitectura modular PSR-4 nativa, tablas <code>bexp_subscribers</code> y <code>bexp_queue</code>, shortcode <code>[boletin_express]</code>, bloque Gutenberg, AJAX con honeypot y rate-limit por IP, doble opt-in y GitHub Updater.</li></ul>"
+    "description": "<p>Boletin WP es un plugin autónomo, ligero y seguro de WordPress (PHP 8.1+) para capturar suscriptores con Nombre y Correo electrónico, enviar automáticamente cada nueva entrada mediante cola WP-Cron e importar/exportar listas en CSV, JSON y TXT.</p>",
+    "installation": "<ol><li>Sube el archivo <code>boletin-express-1.2.0.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletin WP</strong>.</li><li>Configura el color de acento, doble opt-in, categorías y tamaño del lote en el menú <strong>Boletin WP</strong>.</li><li>Inserta el shortcode <code>[boletin_wp]</code> o el bloque de Gutenberg <strong>Boletin WP</strong> en cualquier página o entrada.</li></ol>",
+    "changelog": "<h4>1.2.0</h4><ul><li>Renombrado oficial a <strong>Boletin WP</strong> con nuevo shortcode principal <code>[boletin_wp]</code> (manteniendo compatibilidad con <code>[boletin_express]</code>).</li><li>Agregado enlace directo <strong>Buscar actualizaciones</strong> en la pantalla de <strong>Plugins</strong> de WordPress (además de la pestaña Actualizaciones).</li><li>Agregado ícono propio del plugin en formato SVG y PNG (128x128 y 256x256) para el menú de WordPress, el panel interno y la pantalla de actualizaciones/detalles.</li></ul><h4>1.1.0</h4><ul><li><strong>Fases 2, 3 y 4 completas:</strong> Automatización al publicar entradas, cola WP-Cron por lotes, metabox con envío de prueba AJAX, plantilla HTML responsive con soporte Outlook VML y panel de administración completo con importación/exportación CSV, JSON y TXT.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial (Fase 1).</li></ul>"
   }
 }
