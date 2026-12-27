@@ -1,11 +1,11 @@
 {
   "name": "Boletin WP",
   "slug": "boletin-express",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/BoletinWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-1.2.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-express/boletin-express-2.0.0.zip",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-128x128.png",
     "2x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-256x256.png",
@@ -14,10 +14,10 @@
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-26 19:16:00",
+  "last_updated": "2026-12-27 10:40:00",
   "sections": {
-    "description": "<p>Boletin WP es un plugin autónomo, ligero y seguro de WordPress (PHP 8.1+) para capturar suscriptores con Nombre y Correo electrónico, enviar automáticamente cada nueva entrada mediante cola WP-Cron e importar/exportar listas en CSV, JSON y TXT.</p>",
-    "installation": "<ol><li>Sube el archivo <code>boletin-express-1.2.0.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletin WP</strong>.</li><li>Configura el color de acento, doble opt-in, categorías y tamaño del lote en el menú <strong>Boletin WP</strong>.</li><li>Inserta el shortcode <code>[boletin_wp]</code> o el bloque de Gutenberg <strong>Boletin WP</strong> en cualquier página o entrada.</li></ol>",
-    "changelog": "<h4>1.2.0</h4><ul><li>Renombrado oficial a <strong>Boletin WP</strong> con nuevo shortcode principal <code>[boletin_wp]</code> (manteniendo compatibilidad con <code>[boletin_express]</code>).</li><li>Agregado enlace directo <strong>Buscar actualizaciones</strong> en la pantalla de <strong>Plugins</strong> de WordPress (además de la pestaña Actualizaciones).</li><li>Agregado ícono propio del plugin en formato SVG y PNG (128x128 y 256x256) para el menú de WordPress, el panel interno y la pantalla de actualizaciones/detalles.</li></ul><h4>1.1.0</h4><ul><li><strong>Fases 2, 3 y 4 completas:</strong> Automatización al publicar entradas, cola WP-Cron por lotes, metabox con envío de prueba AJAX, plantilla HTML responsive con soporte Outlook VML y panel de administración completo con importación/exportación CSV, JSON y TXT.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial (Fase 1).</li></ul>"
+    "description": "<p><strong>Boletin WP v2.0.0</strong> es una suite todo-en-uno para WordPress (PHP 8.1+): incluye un <strong>Constructor Visual de Formularios Drag &amp; Drop</strong> (20 tipos de campos, lógica condicional, multipaso, modo conversacional, plantillas, gestor de entradas con gráficos de encuestas/NPS, Smart Tags, Webhooks, Turnstile/reCAPTCHA, registro de usuarios, envío de posts y pagos) integrado con el <strong>Boletín Automático de Entradas por WP-Cron</strong>.</p>",
+    "installation": "<ol><li>Actualiza automáticamente desde <strong>Plugins &rarr; Buscar actualizaciones</strong> o sube <code>boletin-express-2.0.0.zip</code>.</li><li>Ve a <strong>Boletin WP &rarr; Formularios</strong> para crear un formulario desde plantilla o con el Constructor Drag &amp; Drop.</li><li>Inserta <code>[boletin_wp_form id=\"1\"]</code> (o <code>[boletin_wp]</code> para el boletín rápido) en cualquier página.</li></ol>",
+    "changelog": "<h4>2.0.0</h4><ul><li><strong>Nuevo Constructor Visual Drag &amp; Drop:</strong> 20 tipos de campos estándar y Pro (incluyendo Subida de Archivo, Estrellas, Net Promoter Score 0–10, Escala Likert, Firma Digital en Canvas y Salto de Página).</li><li><strong>Lógica Condicional, Formularios Multipaso y Modo Conversacional:</strong> Mostrar/ocultar campos dinámicamente, barra de progreso por pasos y 4 temas visuales (Moderno, Minimalista, Clásico y Oscuro).</li><li><strong>Biblioteca de 8 Plantillas Prediseñadas:</strong> Contacto, Boletín, Encuesta NPS, Cotización, RSVP, Postulación + CV, Onboarding Multipaso y En Blanco.</li><li><strong>Gestor de Entradas (Entries) y Encuestas:</strong> Favoritas, leídas/no leídas, spam, notas internas, vista de firma/adjuntos, exportación CSV/JSON y gráficos automáticos con puntaje NPS.</li><li><strong>Automatizaciones Pro:</strong> Smart Tags, notificaciones por correo, sincronización automática con Boletin WP, Cloudflare Turnstile / reCAPTCHA v2, filtro de palabras, Webhooks firmados HMAC, registro de usuarios, envío de posts desde frontend y enlaces de pago.</li></ul><h4>1.2.0</h4><ul><li>Renombrado a Boletin WP, shortcode <code>[boletin_wp]</code>, enlace Buscar actualizaciones e ícono propio.</li></ul><h4>1.1.0</h4><ul><li>Fases 2, 3 y 4 del boletín automático, WP-Cron, plantilla HTML responsive y panel admin completo.</li></ul>"
   }
 }
