@@ -1,11 +1,11 @@
 {
   "name": "Boletin WP",
   "slug": "boletin-wp",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/BoletinWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-wp/boletin-wp-2.4.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-wp/boletin-wp-2.5.0.zip",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-128x128.png",
     "2x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-256x256.png",
@@ -14,10 +14,10 @@
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "7.4",
-  "last_updated": "2026-12-27 16:05:00",
+  "last_updated": "2026-12-27 16:30:00",
   "sections": {
-    "description": "<p><strong>Boletin WP</strong> es una suite todo-en-uno para WordPress: Constructor Visual de Formularios Drag &amp; Drop + Diseñador Visual de Boletín con vista previa en vivo + Boletín Automático Multi-Contenido (Entradas, Eventos, Convocatorias de Trabajo, Audios y cualquier CPT).</p>",
-    "installation": "<ol><li>Haz clic en <strong>Buscar actualizaciones</strong> en la lista de Plugins o sube <code>boletin-wp-2.4.0.zip</code>.</li><li>En <strong>Boletin WP &rarr; Configuración</strong> marca los tipos de contenido (Eventos, Convocatorias, Audios, Entradas) que deseas enviar automáticamente.</li><li>En <strong>Boletin WP &rarr; Diseñador de Boletín</strong> ajusta el tamaño del logo, título, descripción y previsualiza cualquier contenido real.</li></ol>",
-    "changelog": "<h4>2.4.0</h4><ul><li><strong>Soporte Multi-Contenido (CPTs):</strong> autodetección de todos los tipos de contenido públicos en Configuración (Entradas, Eventos, Convocatorias de Trabajo, Audios/Podcasts, Publicaciones) con envío automático, metabox en cada editor, insignia visual de tipo en el correo, selector multi-tipo en la vista previa y filtro extensible <code>bexp_email_extra_meta</code>.</li><li><strong>Diseñador de Boletín mejorado:</strong> control de tamaño del logo (px), título y descripción personalizados en la cabecera con edición independiente de color, tamaño (px) y grosor (400–800) y vista previa en vivo.</li></ul><h4>2.3.0</h4><ul><li>Íconos propios siempre visibles en Opción múltiple y Casillas + opción \"Otro\" con campo de texto en Casillas.</li></ul><h4>2.2.0</h4><ul><li>Diseñador Visual de Boletín con vista previa en vivo (Escritorio y Móvil) y envío de prueba.</li></ul>"
+    "description": "<p><strong>Boletin WP</strong> es una suite todo-en-uno para WordPress: Constructor Visual de Formularios Drag &amp; Drop + Diseñador Visual de Boletín + Boletín Automático Multi-Contenido (CPTs) + <strong>Resumen Mensual Automático (Recopilación del mes)</strong>.</p>",
+    "installation": "<ol><li>Haz clic en <strong>Buscar actualizaciones</strong> en la lista de Plugins o sube <code>boletin-wp-2.5.0.zip</code>.</li><li>Configura los tipos de contenido y activa el <strong>Resumen Mensual Automático</strong> en <strong>Boletin WP &rarr; Configuración</strong>.</li></ol>",
+    "changelog": "<h4>2.5.0</h4><ul><li><strong>Resumen Mensual Automático (Monthly Digest):</strong> recopila automáticamente todo lo publicado durante el mes anterior en todos los tipos de contenido habilitados y lo envía en lotes seguros vía WP-Cron el día configurado (1–28), con botones para enviar prueba o encolar manualmente.</li><li><strong>Detección ampliada de CPTs (Biblioteca, Podcast y otros plugins):</strong> ahora detecta tanto CPTs públicos como CPTs con interfaz en el admin (<code>show_ui</code>), añade campo de slugs manuales y expone el filtro <code>bexp_digest_extra_items</code> para plugins con tablas SQL propias.</li></ul><h4>2.4.0</h4><ul><li>Soporte Multi-Contenido (CPTs) y cabecera avanzada en el Diseñador de Boletín (tamaño de logo, título y descripción con tipografía).</li></ul><h4>2.3.0</h4><ul><li>Íconos propios en Opción múltiple y Casillas + opción \"Otro\" con campo de texto.</li></ul>"
   }
 }
