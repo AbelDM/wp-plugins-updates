@@ -1,0 +1,23 @@
+{
+  "name": "Boletin WP",
+  "slug": "boletin-wp",
+  "version": "2.0.1",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "author_profile": "https://wa.me/51994447715",
+  "homepage": "https://github.com/AbelDM/BoletinWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/boletin-wp/boletin-wp-2.0.1.zip",
+  "icons": {
+    "1x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-128x128.png",
+    "2x": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon-256x256.png",
+    "svg": "https://raw.githubusercontent.com/AbelDM/BoletinWP/main/assets/images/icon.svg"
+  },
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-27 10:50:00",
+  "sections": {
+    "description": "<p><strong>Boletin WP</strong> es una suite todo-en-uno para WordPress: incluye un <strong>Constructor Visual de Formularios Drag &amp; Drop</strong> (20 tipos de campos, lógica condicional, multipaso, modo conversacional, 8 plantillas, gestor de entradas con gráficos de encuestas/NPS, Smart Tags, Webhooks, Turnstile/reCAPTCHA, registro de usuarios, envío de posts y pagos) integrado con el <strong>Boletín Automático de Entradas por WP-Cron</strong>.</p>",
+    "installation": "<ol><li>Descarga <code>boletin-wp-2.0.1.zip</code> y súbelo desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.</li><li>Activa <strong>Boletin WP</strong>.</li><li>Ve a <strong>Boletin WP &rarr; Formularios</strong> para crear un formulario o usa <code>[boletin_wp]</code> para el boletín rápido.</li></ol>",
+    "changelog": "<h4>2.0.1</h4><ul><li><strong>Compatibilidad total PHP 7.4 a 8.4:</strong> eliminada sintaxis exclusiva de PHP 8.1+ (<code>readonly</code>, <code>never</code>, <code>match</code>) que podía causar error fatal al activar en hostings con PHP 7.4/8.0.</li><li>Protección contra redeclaración de clases/constantes al instalar sobre una copia previa.</li><li>Unificación completa del slug, archivo principal (<code>boletin-wp.php</code>), paquete (<code>boletin-wp-2.0.1.zip</code>) y manifiesto bajo <strong>Boletin WP</strong>.</li></ul><h4>2.0.0</h4><ul><li>Lanzamiento de Boletin WP: Constructor Visual Drag &amp; Drop, 20 campos Pro, lógica condicional, formularios multipaso, modo conversacional, 8 plantillas, gestor de entradas con gráficos NPS y boletín automático por WP-Cron.</li></ul>"
+  }
+}
