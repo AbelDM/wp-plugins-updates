@@ -1,16 +1,16 @@
 {
   "name": "EventFlow Pro",
   "slug": "eventflow-pro",
-  "version": "1.10.0",
+  "version": "1.10.1",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/EventFlow-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.10.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.10.1.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 02:55:00",
+  "last_updated": "2026-12-28 03:10:00",
   "sections": {
-    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, lista ultracompacta minimalista, Live Now Calendar con color de fondo personalizable, ampliación de imagen destacada en popup, mapa interactivo Leaflet, botón de inscripción configurable con nota informativa y paridad con EventON 5.1.3.</p>",
-    "changelog": "<h4>1.10.0</h4><ul><li><strong>Ver eventos pasados más limpio:</strong> Al activar o mostrar eventos pasados (<code>past_only=\"yes\"</code>), se ocultan los selectores de Mes, Año, Hoy y el botón Ver eventos pasados.</li><li><strong>Características y protocolos en español:</strong> Traducidas todas las etiquetas de chips (incluyendo <em>Livestream</em> &rarr; <strong>Transmisión en vivo</strong>).</li><li><strong>Cabecera del popup más limpia:</strong> Eliminada la fecha y hora justo debajo del título; ahora muestra únicamente el título y su texto de descripción.</li><li><strong>Texto informativo junto a REGISTRARSE AQUÍ:</strong> Añadido al costado del botón de inscripción (configurable en <em>Ajustes &gt; General y Apariencia</em>).</li><li><strong>Sucediendo ahora (Live Now):</strong> Eliminada la fecha/hora del banner y añadido selector de color de fondo personalizable con contraste automático.</li><li><strong>Lista de eventos ultracompacta:</strong> Reducida aún más la altura vertical con miniatura de <code>54px</code> y metadatos inferiores integrados en una sola línea compacta.</li></ul><h4>1.9.0</h4><ul><li>Ampliar imagen en popup (Lightbox), lista compacta, botón de inscripción reubicado y configurable, título de Próximo evento en grosor 400 y Countdown del popup más notorio.</li></ul>"
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, lista estilo EventON con altura ajustada y miniatura/fecha destacada, Live Now Calendar con color de fondo personalizable, ampliación de imagen destacada en popup, mapa interactivo Leaflet, botón de inscripción configurable con nota informativa y paridad con EventON 5.1.3.</p>",
+    "changelog": "<h4>1.10.1</h4><ul><li><strong>Corrección de altura real en la vista de Lista (estilo EventON):</strong> Eliminado el espacio vacío de <code>220px</code> dentro de cada fila de evento (provocado por <code>flex-basis: 220px</code> en columna flex), restaurando la <strong>miniatura grande (96px)</strong> y la <strong>fecha destacada grande</strong> con una caja limpia y proporcionada.</li><li><strong>Restaurada la barra de navegación en Ver eventos pasados:</strong> Vuelve al comportamiento de <code>v1.9.0</code> manteniendo visibles Mes, Año, Hoy y Ver eventos pasados.</li></ul><h4>1.10.0</h4><ul><li>Características y protocolos en español (<em>Livestream</em> &rarr; <strong>Transmisión en vivo</strong>), cabecera del popup sin fecha/hora, nota informativa al costado de <strong>REGISTRARSE AQUÍ</strong> y <strong>Sucediendo ahora</strong> con fondo personalizable y sin reloj.</li></ul>"
   }
 }
