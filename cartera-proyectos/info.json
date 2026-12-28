@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.11.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.11.1.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-28 16:52:00",
+  "last_updated": "2026-12-28 17:02:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
-    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú interactivo, detección automática de proyectos finalizados por fecha, ajustes exclusivos del Popup de Proyectos y un Slider Minimalista nativo para WPBakery Page Builder.</p>",
-    "changelog": "<h4>1.11.0</h4><ul><li><strong>Nuevo elemento nativo para WPBakery Page Builder — Slider de Proyectos (Minimalista):</strong> carrusel ligero y responsivo (sin dependencias externas) acoplado en la categoría <em>Cartera de Proyectos</em> de WPBakery y también disponible vía shortcode <code>[cartera_proyectos_slider]</code>. Incluye filtros por Línea de Acción, Lugar y Estado, columnas configurables para Escritorio/Tablet, autoplay con pausa al pasar el cursor, flechas, puntos indicadores, Design Options CSS y apertura en el Popup de Ficha Técnica o enlace directo.</li><li><strong>README.md actualizado:</strong> documentación completa con arquitectura, shortcodes, tabla de parámetros del slider WPBakery, características de seguridad e instalación.</li></ul><h4>1.10.0</h4><ul><li>Estado automático FINALIZADO por fecha de finalización, retiro de etiqueta de Línea de Acción en tarjetas, opción Target (_blank / _self) en botón VER MÁS del Popup y cierre/contracción al volver a presionar el mismo proyecto en la vista Mapa.</li></ul>"
+    "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú interactivo, detección automática de proyectos finalizados por fecha, ajustes exclusivos del Popup de Proyectos y un Slider de Proyectos nativo para WPBakery Page Builder.</p>",
+    "changelog": "<h4>1.11.1</h4><ul><li><strong>WPBakery Slider de Proyectos:</strong> renombrado el elemento a <em>Slider de Proyectos</em> (sin la etiqueta minimalista) y corregidos los botones de previo/siguiente para que sean más pequeños (30px), compactos y con flechas SVG nítidas y siempre visibles frente a estilos de temas externos.</li></ul><h4>1.11.0</h4><ul><li>Nuevo elemento nativo para WPBakery Page Builder (<code>[cartera_proyectos_slider]</code>) y README.md actualizado.</li></ul>"
   }
 }
