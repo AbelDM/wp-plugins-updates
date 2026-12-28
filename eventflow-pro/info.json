@@ -1,16 +1,16 @@
 {
   "name": "EventFlow Pro",
   "slug": "eventflow-pro",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/EventFlow-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.8.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.9.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 02:25:00",
+  "last_updated": "2026-12-28 02:40:00",
   "sections": {
-    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, Live Now Calendar estilo EventON con contador de próximo evento, mapa interactivo Leaflet, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo y paridad con EventON 5.1.3.</p>",
-    "changelog": "<h4>1.8.0</h4><ul><li>Reorganizada la información en la <strong>lista de eventos</strong> en 2 niveles limpios: arriba <strong>Título y Descripción</strong>, y abajo <strong>Evento organizado por, Modalidad (Presencial/Virtual), FINALIZADO, Hora, Lugar</strong> y <strong>Countdown</strong>.</li><li>Corregida la vista <strong>Tarjetas (Tile)</strong> para mostrar un badge de fecha blanco/negro de alto contraste (Día / Mes / Año) y la fecha/hora completa en cada tarjeta.</li><li>Vista <strong>Eventos sucediendo ahora</strong> (<code>happening_now=\"yes\"</code>) rediseñada al estilo <strong>Live Now Calendar de EventON</strong> con indicador pulsante en vivo y sección <strong>Próximo evento en &lt;contador&gt;</strong> en tiempo real.</li></ul><h4>1.7.0</h4><ul><li>Fecha blanca/negra destacada, contraste automático, miniatura 96px, etiqueta Presencial/Virtual, Event Countdown en lista y texto Evento organizado por.</li></ul>"
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, Live Now Calendar estilo EventON con contador de próximo evento, ampliación de imagen destacada en popup, mapa interactivo Leaflet, botón de inscripción configurable (Boletín WP / formulario / enlace externo), obtener direcciones multimodo y paridad con EventON 5.1.3.</p>",
+    "changelog": "<h4>1.9.0</h4><ul><li><strong>Ampliar imagen en el popup:</strong> La imagen destacada dentro del popup ahora incluye un botón y clic directo para ver la imagen completa en un visor Lightbox.</li><li><strong>Lista de eventos más compacta y minimalista:</strong> Reducida la altura vertical de cada tarjeta en lista con espaciado y miniatura equilibrados.</li><li><strong>Botón de inscripción reubicado y personalizable:</strong> El botón <strong>REGISTRARSE AQUÍ</strong> ahora aparece justo después de <strong>Fecha y Hora</strong> en el popup, y permite configurar su <strong>color de fondo, color de texto, tamaño y grosor</strong> desde <em>Ajustes &gt; Tipografía y Textos</em>.</li><li><strong>Live Now — Próximo evento en:</strong> Título ajustado a grosor <code>400</code> (Normal).</li><li><strong>Countdown del popup más grande y notorio:</strong> Diseño destacado tipo banner con dígitos grandes y fichas de tiempo de alto contraste.</li></ul><h4>1.8.0</h4><ul><li>Reorganizada la lista de eventos en 2 niveles limpios, fecha destacada en vista Tarjetas (Tile) y Live Now Calendar con contador de próximo evento.</li></ul>"
   }
 }
