@@ -1,16 +1,16 @@
 {
   "name": "EventFlow Pro",
   "slug": "eventflow-pro",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/EventFlow-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.6.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.7.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 01:25:00",
+  "last_updated": "2026-12-28 01:48:00",
   "sections": {
-    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, mapa interactivo Leaflet en el editor de eventos, contraste Light/Dark por evento, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo, tipografía configurable completa y paridad con EventON 5.1.3.</p>",
-    "changelog": "<h4>1.6.0</h4><ul><li>Botones de previo y siguiente del <strong>Slider</strong> achicados (<code>30×30px</code>) y reubicados limpiamente <strong>fuera del contenido</strong> de las tarjetas.</li><li>Nueva opción de contraste <strong>Light / Dark</strong> (Automático, Dark texto blanco, Light texto oscuro) en el metabox <strong>Color del Evento</strong> con vista previa en vivo, acomodando títulos, subtítulos, fechas, metadatos y cabecera del popup al color elegido.</li><li>Nuevo grupo de tipografía independiente en <strong>Ajustes &gt; Tipografía y Textos</strong> para configurar color, tamaño y grosor de los encabezados de sección del popup (<em>Detalle del evento, Fecha y Hora, Ubicación, Organizado por, Guardar en tu calendario</em>, etc.).</li></ul><h4>1.5.0</h4><ul><li>Miniatura antes de fecha, fechas sin redundancia con a.m./p.m., buscador alineado, tipografía configurable, botón de inscripción (Boletín WP / enlace externo) y obtener direcciones multimodo.</li></ul>"
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, mapa interactivo Leaflet, Event Countdown por evento en lista, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo, tipografía configurable y paridad con EventON 5.1.3.</p>",
+    "changelog": "<h4>1.7.0</h4><ul><li>Fecha de la lista de eventos con <strong>fondo blanco y texto negro</strong>, más grande y notoria (<code>28px</code> el día).</li><li>Contraste <strong>100% automático</strong>: cualquier color elegido usa modo dark (texto blanco) y fondo blanco usa modo light (texto oscuro).</li><li>Miniatura de imagen destacada en la lista agrandada a <code>96×96px</code>.</li><li>Etiqueta automática de modalidad en cada evento de la lista: <strong>Presencial</strong>, <strong>Evento Virtual</strong> o <strong>Híbrido</strong>.</li><li>Nuevo checkbox <strong>Activar Event Countdown</strong> al crear/editar un evento; al activarlo muestra la cuenta regresiva en tiempo real directamente en la lista de eventos y en el popup.</li><li>Línea de texto <strong>Evento organizado por: ...</strong> visible en la lista de eventos.</li></ul><h4>1.6.0</h4><ul><li>Botones del Slider compactos y fuera del contenido, y tipografía independiente para encabezados de sección del popup.</li></ul>"
   }
 }
