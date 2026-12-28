@@ -1,0 +1,18 @@
+{
+  "name": "SlideRevWP",
+  "slug": "sliderevwp",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "author_profile": "https://wa.me/51994447715",
+  "homepage": "https://github.com/AbelDM/SlideRev-WP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/sliderevwp/sliderevwp-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.2",
+  "last_updated": "2026-12-28 15:25:00",
+  "sections": {
+    "description": "<p><strong>SlideRevWP</strong> es un constructor visual profesional de sliders, carruseles, hero sections y animaciones dinámicas para WordPress, inspirado en Slider Revolution v7.x. Incluye tablas personalizadas, Editor Visual React SPA con timeline por keyframes, motor frontend en Vanilla JS + Web Animations API sin jQuery, bloque nativo de Gutenberg, elemento nativo para WPBakery Page Builder y actualizaciones automáticas desde GitHub.</p>",
+    "installation": "<ol><li>Descarga <code>sliderevwp-1.0.0.zip</code> y súbelo desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>SlideRevWP</strong> en tu sitio WordPress.</li><li>Abre el menú <strong>SlideRevWP</strong> en WP Admin para diseñar tus sliders e insértalos usando <code>[sliderevwp alias=\"tu-alias\"]</code>, el bloque de Gutenberg o el elemento de WPBakery.</li></ol>",
+    "changelog": "<h4>1.0.0 — 2026-12-28</h4><ul><li><strong>Lanzamiento inicial:</strong> Arquitectura OOP con PSR-4 nativo y tablas personalizadas (<code>srwp_sliders</code> y <code>srwp_slides</code>).</li><li><strong>Editor Visual SPA:</strong> Interfaz en React 18 + TypeScript + Zustand con capas (texto, imagen, botón, video, forma), breakpoints responsive y línea de tiempo por keyframes.</li><li><strong>Motor Frontend Vanilla JS:</strong> Renderizado sin jQuery con Web Animations API, carga condicional de assets, swipe táctil y navegación por teclado.</li><li><strong>Integraciones:</strong> Shortcode <code>[sliderevwp]</code>, bloque nativo de Gutenberg y elemento nativo para WPBakery Page Builder.</li><li><strong>Actualizaciones automáticas:</strong> Integración directa con <code>wp-plugins-updates</code> en GitHub y botón manual <em>Buscar actualizaciones</em>.</li></ul>"
+  }
+}
