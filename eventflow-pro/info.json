@@ -1,16 +1,16 @@
 {
   "name": "EventFlow Pro",
   "slug": "eventflow-pro",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/EventFlow-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.5.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.6.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 00:55:00",
+  "last_updated": "2026-12-28 01:25:00",
   "sections": {
-    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, mapa interactivo Leaflet en el editor de eventos, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo, tipografía configurable, color distintivo estilo EventON y paridad con EventON 5.1.3.</p>",
-    "changelog": "<h4>1.5.0</h4><ul><li>Orden visual actualizado en la lista: <strong>miniatura destacada primero y luego la fecha</strong>.</li><li>Fechas sin redundancia en eventos del mismo día + formato horario <strong>a.m. / p.m.</strong> (ej. <code>21/11/2026 · 07:00 a.m. – 11:00 a.m.</code>).</li><li>Corregido el alineamiento del ícono SVG dentro del cuadro de búsqueda de filtros.</li><li>Ocultos los logos de organizadores en la lista (visibles solo al abrir el evento).</li><li>Nueva pestaña <strong>Ajustes &gt; Tipografía y Textos</strong> para configurar color, tamaño y grosor en filtros, lista, botones y popups.</li><li>Color elegido por evento aplicado automáticamente al fondo de la tarjeta en la lista (con contraste automático).</li><li>Corregido el filtro de <strong>Ver eventos pasados</strong> en zona horaria de WordPress para excluir estrictamente el mes actual.</li><li>Nueva pestaña <strong>Inscripción / Registro</strong> con botón configurable (<code>REGISTRARSE AQUÍ</code>) para abrir un modal con <strong>Boletín WP</strong> (shortcode), formulario integrado con aforo o enlace externo.</li><li>Nueva opción <strong>Obtener direcciones</strong> con rutas directas: Mejor ruta, Auto, Transporte público, Caminando, Bicicleta, Waze y OpenStreetMap.</li></ul><h4>1.4.0</h4><ul><li>Mapa interactivo Leaflet directo en el editor de eventos, color lateral estilo EventON, organizadores ilimitados, tamaño de logo configurable y popup con íconos SVG.</li></ul>"
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, mapa interactivo Leaflet en el editor de eventos, contraste Light/Dark por evento, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo, tipografía configurable completa y paridad con EventON 5.1.3.</p>",
+    "changelog": "<h4>1.6.0</h4><ul><li>Botones de previo y siguiente del <strong>Slider</strong> achicados (<code>30×30px</code>) y reubicados limpiamente <strong>fuera del contenido</strong> de las tarjetas.</li><li>Nueva opción de contraste <strong>Light / Dark</strong> (Automático, Dark texto blanco, Light texto oscuro) en el metabox <strong>Color del Evento</strong> con vista previa en vivo, acomodando títulos, subtítulos, fechas, metadatos y cabecera del popup al color elegido.</li><li>Nuevo grupo de tipografía independiente en <strong>Ajustes &gt; Tipografía y Textos</strong> para configurar color, tamaño y grosor de los encabezados de sección del popup (<em>Detalle del evento, Fecha y Hora, Ubicación, Organizado por, Guardar en tu calendario</em>, etc.).</li></ul><h4>1.5.0</h4><ul><li>Miniatura antes de fecha, fechas sin redundancia con a.m./p.m., buscador alineado, tipografía configurable, botón de inscripción (Boletín WP / enlace externo) y obtener direcciones multimodo.</li></ul>"
   }
 }
