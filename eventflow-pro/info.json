@@ -1,16 +1,16 @@
 {
   "name": "EventFlow Pro",
   "slug": "eventflow-pro",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/EventFlow-Pro",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.7.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/eventflow-pro/eventflow-pro-1.8.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 01:48:00",
+  "last_updated": "2026-12-28 02:25:00",
   "sections": {
-    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, mapa interactivo Leaflet, Event Countdown por evento en lista, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo, tipografía configurable y paridad con EventON 5.1.3.</p>",
-    "changelog": "<h4>1.7.0</h4><ul><li>Fecha de la lista de eventos con <strong>fondo blanco y texto negro</strong>, más grande y notoria (<code>28px</code> el día).</li><li>Contraste <strong>100% automático</strong>: cualquier color elegido usa modo dark (texto blanco) y fondo blanco usa modo light (texto oscuro).</li><li>Miniatura de imagen destacada en la lista agrandada a <code>96×96px</code>.</li><li>Etiqueta automática de modalidad en cada evento de la lista: <strong>Presencial</strong>, <strong>Evento Virtual</strong> o <strong>Híbrido</strong>.</li><li>Nuevo checkbox <strong>Activar Event Countdown</strong> al crear/editar un evento; al activarlo muestra la cuenta regresiva en tiempo real directamente en la lista de eventos y en el popup.</li><li>Línea de texto <strong>Evento organizado por: ...</strong> visible en la lista de eventos.</li></ul><h4>1.6.0</h4><ul><li>Botones del Slider compactos y fuera del contenido, y tipografía independiente para encabezados de sección del popup.</li></ul>"
+    "description": "<p>Plataforma empresarial de gestión de eventos para WordPress con arquitectura modular Core + 25 Addons activables, Live Now Calendar estilo EventON con contador de próximo evento, mapa interactivo Leaflet, botón de inscripción (Boletín WP / formulario / enlace externo), obtener direcciones multimodo y paridad con EventON 5.1.3.</p>",
+    "changelog": "<h4>1.8.0</h4><ul><li>Reorganizada la información en la <strong>lista de eventos</strong> en 2 niveles limpios: arriba <strong>Título y Descripción</strong>, y abajo <strong>Evento organizado por, Modalidad (Presencial/Virtual), FINALIZADO, Hora, Lugar</strong> y <strong>Countdown</strong>.</li><li>Corregida la vista <strong>Tarjetas (Tile)</strong> para mostrar un badge de fecha blanco/negro de alto contraste (Día / Mes / Año) y la fecha/hora completa en cada tarjeta.</li><li>Vista <strong>Eventos sucediendo ahora</strong> (<code>happening_now=\"yes\"</code>) rediseñada al estilo <strong>Live Now Calendar de EventON</strong> con indicador pulsante en vivo y sección <strong>Próximo evento en &lt;contador&gt;</strong> en tiempo real.</li></ul><h4>1.7.0</h4><ul><li>Fecha blanca/negra destacada, contraste automático, miniatura 96px, etiqueta Presencial/Virtual, Event Countdown en lista y texto Evento organizado por.</li></ul>"
   }
 }
