@@ -1,0 +1,18 @@
+{
+  "name": "UrlShortWP",
+  "slug": "urlshortwp",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "author_profile": "https://wa.me/51994447715",
+  "homepage": "https://github.com/AbelDM/UrlShortWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/urlshortwp-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.1",
+  "last_updated": "2026-12-28 19:20:00",
+  "sections": {
+    "description": "<p><strong>UrlShortWP</strong> es un acortador de enlaces y gestor de redirecciones inteligente en tu propio dominio para WordPress, sin depender de Jetpack ni servicios externos. Combina enlaces automáticos por tipo de contenido (CPT) en formato numérico o Base62, enlaces personalizados con soporte completo de parámetros UTM, analítica ligera sin almacenar IPs y actualizaciones automáticas desde GitHub.</p>",
+    "installation": "<ol><li>Descarga <code>urlshortwp-1.0.0.zip</code> y súbelo desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>UrlShortWP</strong> en WordPress.</li><li>Gestiona tus enlaces cortos y prefijos desde el panel de administración y actualiza directamente desde <strong>Plugins</strong> o <strong>Escritorio &gt; Actualizaciones</strong>.</li></ol>",
+    "changelog": "<h4>1.0.0 — 2026-12-28</h4><ul><li>Arquitectura modular PSR-4 (<code>UrlShortWP\\</code>) compatible con PHP 8.1–8.3 y WordPress 6.4+.</li><li>Creación automática de tablas optimizadas <code>uswp_links</code> y <code>uswp_clicks</code> con <code>dbDelta()</code>.</li><li>Motor de redirección en <code>template_redirect</code> (prioridad 1 en <code>is_404()</code>) con soporte para enlaces personalizados, CPTs automáticos (ID numérico y Base62 sin conflicto) y anexado/pass-through de parámetros UTM.</li><li>Registro ligero de clics con detección de dispositivo y filtrado de bots, sin almacenar IPs.</li><li>Sistema nativo de actualizaciones automáticas desde GitHub (<code>GitHubUpdater</code>) con botón manual <em>Buscar actualizaciones</em>.</li></ul>"
+  }
+}
