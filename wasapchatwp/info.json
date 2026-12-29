@@ -1,14 +1,14 @@
 {
   "name": "WasapChatWP",
   "slug": "wasapchatwp",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/WasapChatWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/wasapchatwp-1.0.4.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/wasapchatwp-1.0.5.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-29 18:12:00",
+  "last_updated": "2026-12-29 18:20:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/icon.svg",
@@ -17,7 +17,7 @@
   },
   "sections": {
     "description": "<p>Plugin profesional de chat y botón flotante de WhatsApp multi-agente para <strong>WordPress</strong> y <strong>WooCommerce (HPOS)</strong>, con horarios semanales y turnos partidos en tiempo real, rotación Round-Robin, captura de leads Pre-Chat, analítica con exportación CSV, integración GA4/GTM/Meta Pixel, webhooks seguros y rendimiento optimizado sin jQuery.</p>",
-    "installation": "<ol><li>Sube <code>wasapchatwp-1.0.4.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>WasapChatWP</strong>.</li><li>Crea tu primer agente en <strong>WasapChatWP &gt; Agentes</strong> y personaliza el widget en <strong>WasapChatWP &gt; Ajustes</strong>.</li></ol>",
-    "changelog": "<h4>1.0.4</h4><ul><li><strong>Etiqueta flotante animada:</strong> el mensaje <em>¿Necesitas ayuda?</em> aparece y desaparece suavemente durante la navegación (se pausa al pasar el cursor y se oculta al abrir el widget).</li><li><strong>Estilo Offline rediseñado:</strong> el botón shortcode de agentes Offline usa ahora un diseño sutil de tarjeta escarchada con borde discontinuo, texto oscuro de alto contraste e insignia ámbar legible.</li><li><strong>Orden automático Online primero:</strong> los agentes en línea aparecen siempre arriba en el widget flotante y en listados de agentes.</li><li><strong>Alerta al hacer clic en agente Offline:</strong> al pulsar un agente desconectado (en la burbuja o en el botón shortcode) se muestra una alerta modal informando que no está disponible o el tiempo exacto que debe esperar según su horario.</li></ul><h4>1.0.3</h4><ul><li>Tipografía configurable del widget, avatar más grande (54px) y estado visual Offline en botones shortcode.</li></ul><h4>1.0.2</h4><ul><li>Sección <strong>Button Style</strong> por agente, etiqueta Online/Offline y aislamiento CSS contra estilos del tema.</li></ul><h4>1.0.1</h4><ul><li>Ícono SVG propio del plugin y enlace directo <strong>Buscar actualizaciones</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>WasapChatWP</strong>.</li></ul>"
+    "installation": "<ol><li>Sube <code>wasapchatwp-1.0.5.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>WasapChatWP</strong>.</li><li>Crea tu primer agente en <strong>WasapChatWP &gt; Agentes</strong> y personaliza el widget en <strong>WasapChatWP &gt; Ajustes</strong>.</li></ol>",
+    "changelog": "<h4>1.0.5</h4><ul><li><strong>Horario de atención en la alerta Offline:</strong> al hacer clic en un agente fuera de horario (en la burbuja o en el botón shortcode), el modal muestra también su horario de atención agrupado por días y turnos.</li><li><strong>Tipografía configurable para estados de agente:</strong> tamaño (px), grosor y color independientes para las etiquetas <em>En línea</em> y <em>Disponible en... / Offline</em> dentro del widget con vista previa en vivo.</li><li><strong>Estilo limpio en alerta Offline:</strong> el título de la alerta y el botón <em>Entendido</em> usan peso tipográfico <code>400</code> (Normal).</li></ul><h4>1.0.4</h4><ul><li>Etiqueta <em>¿Necesitas ayuda?</em> animada, estilo Offline rediseñado, agentes Online primero y alerta modal al hacer clic en agentes desconectados.</li></ul><h4>1.0.3</h4><ul><li>Tipografía configurable del widget y avatar grande (54px) en botón shortcode.</li></ul><h4>1.0.2</h4><ul><li>Sección <strong>Button Style</strong> por agente y aislamiento CSS contra temas.</li></ul><h4>1.0.1</h4><ul><li>Ícono SVG propio y enlace <strong>Buscar actualizaciones</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>WasapChatWP</strong>.</li></ul>"
   }
 }
