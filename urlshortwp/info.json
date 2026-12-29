@@ -1,18 +1,22 @@
 {
   "name": "UrlShortWP",
   "slug": "urlshortwp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
-  "homepage": "https://github.com/AbelDM/UrlShortWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/urlshortwp-1.1.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/urlshortwp-1.2.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-28 19:40:00",
+  "last_updated": "2026-12-28 20:00:00",
+  "icons": {
+    "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/icon.svg",
+    "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/icon-256x256.png",
+    "2x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/urlshortwp/icon-256x256.png"
+  },
   "sections": {
-    "description": "<p><strong>UrlShortWP</strong> es un acortador de enlaces y gestor de redirecciones inteligente en tu propio dominio para WordPress, sin depender de Jetpack ni servicios externos. Incluye panel de administración completo (Enlaces Personalizados, Estadísticas con exportación CSV, Ajustes con detección dinámica de CPTs y sección de Autor/Soporte), validación en tiempo real de colisiones, constructor visual de parámetros UTM, metabox de Enlace Rápido y actualizaciones automáticas desde GitHub.</p>",
-    "installation": "<ol><li>Descarga <code>urlshortwp-1.1.0.zip</code> y súbelo desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong> (o actualiza directo desde <strong>Plugins</strong>).</li><li>Activa <strong>UrlShortWP</strong> en WordPress.</li><li>Abre el menú <strong>UrlShortWP</strong> para crear enlaces cortos, revisar estadísticas y configurar prefijos por CPT en <strong>Ajustes</strong>.</li></ol>",
-    "changelog": "<h4>1.1.0 — 2026-12-28</h4><ul><li><strong>Panel de administración completo:</strong> Menú <em>UrlShortWP</em> con pestañas <em>Enlaces Personalizados</em>, <em>Estadísticas</em> y <em>Ajustes</em>, más enlace directo <em>Ajustes</em> en la lista de plugins.</li><li><strong>Apartado de Ajustes y Autor/Soporte:</strong> Mapa editable de prefijos detectando dinámicamente todos los CPTs públicos, selector de formato Numérico/Base62, prefijo personalizado por defecto, botón manual <em>Buscar actualizaciones</em> y tarjeta de Autor y Soporte (Abel Daza / WhatsApp +51 994447715).</li><li><strong>Validación estricta en tiempo real (AJAX + PHP):</strong> Detecta alias duplicados, rutas reservadas y colisiones con páginas/entradas sugiriendo alternativas disponibles.</li><li><strong>Constructor visual de parámetros UTM:</strong> Botones rápidos (<code>whatsapp</code>, <code>facebook</code>, <code>instagram</code>, <code>boletin</code>, <code>qr</code>, etc.) y vista previa en vivo de la URL final.</li><li><strong>Metabox Enlace Rápido:</strong> Disponible en la barra lateral de todos los CPTs con prefijo asignado, con botón de copiar en un clic, contador de clics y acceso rápido a UTM.</li><li><strong>Estadísticas y exportación CSV:</strong> Resumen de clics, Top 10 enlaces más usados, desglose por dispositivo y descarga en CSV.</li></ul><h4>1.0.0 — 2026-12-28</h4><ul><li>Lanzamiento inicial con arquitectura PSR-4, tablas SQL optimizadas, utilidades Base62, motor de redirección y actualizador GitHub.</li></ul>"
+    "description": "<p><strong>UrlShortWP</strong> es un acortador de enlaces y gestor de redirecciones inteligente en tu propio dominio para WordPress, sin depender de Jetpack ni servicios externos. Genera enlaces cortos sin <code>www.</code>, códigos QR vectoriales en <strong>SVG</strong> estilo Bitly, soporte completo de parámetros UTM, metabox de Enlace Rápido y estadísticas ligeras.</p>",
+    "installation": "<ol><li>Descarga <code>urlshortwp-1.2.0.zip</code> y súbelo desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong> (o actualiza directo desde <strong>Plugins</strong>).</li><li>Activa <strong>UrlShortWP</strong> en WordPress.</li><li>Abre el menú <strong>UrlShortWP</strong> para gestionar enlaces cortos, códigos QR en SVG, estadísticas y prefijos por CPT.</li></ol>",
+    "changelog": "<h4>1.2.0 — 2026-12-28</h4><ul><li><strong>Códigos QR vectoriales en SVG (estilo Bitly):</strong> Generador nativo sin APIs externas con modal de vista previa, selector de color, descarga directa en <code>.svg</code> y copia de SVG en la tabla de Enlaces y en el Metabox de CPTs.</li><li><strong>Enlaces aún más cortos sin <code>www.</code>:</strong> Elimina automáticamente <code>www.</code> de los enlaces cortos mostrados, copiados y códigos QR (configurable en Ajustes).</li><li><strong>Ícono propio del plugin:</strong> Nuevo logotipo vectorial SVG y PNG 256×256 en la cabecera del panel, Escritorio &gt; Actualizaciones y modal de detalles.</li><li><strong>Limpieza de información del plugin:</strong> Se retiraron los enlaces al repositorio de la ficha del plugin y del apartado de Autor.</li></ul><h4>1.1.0 — 2026-12-28</h4><ul><li>Panel de administración completo (Enlaces Personalizados, Estadísticas con CSV, Ajustes con detección dinámica de CPTs y Autor/Soporte), validación AJAX de colisiones, constructor UTM y Metabox Enlace Rápido.</li></ul><h4>1.0.0 — 2026-12-28</h4><ul><li>Lanzamiento inicial con arquitectura PSR-4, tablas SQL optimizadas, utilidades Base62, motor de redirección y actualizador nativo.</li></ul>"
   }
 }

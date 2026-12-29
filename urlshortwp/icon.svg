@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="UrlShortWP">
+  <defs>
+    <linearGradient id="uswpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="uswpAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#uswpBg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 148l40-40"/>
+    <path d="M96 112l-22 22a34 34 0 0 0 48 48l22-22"/>
+    <path d="M160 144l22-22a34 34 0 0 0-48-48l-22 22" stroke="url(#uswpAccent)"/>
+  </g>
+  <circle cx="192" cy="192" r="24" fill="#22c55e"/>
+  <path d="M182 192l7 7 14-15" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
