@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="TablasWP">
+  <defs>
+    <linearGradient id="twpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="55%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#twpBg)"/>
+  <rect x="38" y="46" width="180" height="164" rx="18" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="10"/>
+  <rect x="43" y="51" width="170" height="42" rx="12" fill="#ffffff"/>
+  <circle cx="66" cy="72" r="7" fill="#0f766e"/>
+  <rect x="86" y="66" width="106" height="12" rx="6" fill="#0284c7"/>
+  <line x1="98" y1="93" x2="98" y2="206" stroke="#ffffff" stroke-width="8" stroke-opacity="0.9"/>
+  <line x1="158" y1="93" x2="158" y2="206" stroke="#ffffff" stroke-width="8" stroke-opacity="0.9"/>
+  <line x1="42" y1="132" x2="214" y2="132" stroke="#ffffff" stroke-width="8" stroke-opacity="0.9"/>
+  <line x1="42" y1="170" x2="214" y2="170" stroke="#ffffff" stroke-width="8" stroke-opacity="0.9"/>
+  <rect x="110" y="143" width="36" height="16" rx="5" fill="#38bdf8"/>
+  <rect x="170" y="105" width="32" height="16" rx="5" fill="#34d399"/>
+  <rect x="54" y="181" width="32" height="16" rx="5" fill="#fbbf24"/>
+</svg>
