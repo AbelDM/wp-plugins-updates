@@ -1,14 +1,14 @@
 {
   "name": "TablasWP",
   "slug": "tablaswp",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/TablasWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.5.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.6.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-29 16:22:00",
+  "last_updated": "2026-12-29 16:33:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
@@ -16,7 +16,7 @@
     "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg"
   },
   "sections": {
-    "description": "<p><strong>TablasWP</strong> es un plugin moderno, compacto y responsivo para WordPress estilo wpDataTables: tablas editables por popup con selector de fecha (datepicker), importación/exportación agrupada con íconos, diseño y botones 100% configurables, impresión/PDF exclusiva de la tabla y gráficos interactivos multi-motor.</p>",
-    "changelog": "<h4>1.5.0</h4><ul><li>Selector de fecha nativo (Datepicker) automático para columnas de tipo <code>date</code> en popups de Admin, popups de Frontend y edición inline.</li><li>Al agregar una nueva fila, ahora se inserta y aparece en el primer lugar (parte superior de la tabla).</li><li>Popups modales modernos en <strong>3. Datos</strong> tanto para <strong>+ Agregar fila</strong> como para <strong>Editar</strong> cualquier registro existente.</li><li>Nuevo cuadro de búsqueda en vivo dentro de la sección <strong>3. Datos</strong> para encontrar rápidamente cualquier registro y editarlo.</li></ul><h4>1.4.0</h4><ul><li>Colores precisos en botones/enlaces, diseño 100% responsive, botón agrupado Exportar con íconos (400-Normal), íconos configurables y buscador más ancho.</li></ul>"
+    "description": "<p><strong>TablasWP</strong> es un plugin moderno, compacto y 100% responsivo (tarjetas apiladas en móvil y diseño fluido en tablet) para WordPress estilo wpDataTables: tablas editables por popup con selector de fecha, importación/exportación agrupada con íconos, diseño y botones configurables, impresión/PDF exclusiva de la tabla y gráficos multi-motor.</p>",
+    "changelog": "<h4>1.6.0</h4><ul><li>Editor de tablas y gráficos expandido al <strong>100% del ancho completo</strong> de la pantalla en WordPress Admin.</li><li>Corregida la visibilidad de la columna <strong>Acciones (Editar / Eliminar)</strong> y el botón <strong>Nueva fila</strong> en Frontend: ahora se ocultan automáticamente cuando <em>Edición en Frontend</em> está desactivado o cuando todas las columnas están marcadas como no editables (y las tablas nuevas/importadas nacen en modo solo lectura para visitantes).</li><li>Diseño responsivo real en <strong>móviles y tablets</strong>: en pantallas móviles (&lt;=768px) cada fila se transforma en una tarjeta apilada con etiquetas automáticas (<code>data-label</code>) y en tablets (&lt;=1024px) se optimiza el espaciado y scroll fluido.</li></ul><h4>1.5.0</h4><ul><li>Datepicker automático, nuevas filas al inicio, popups Agregar/Editar y buscador en sección Datos.</li></ul>"
   }
 }
