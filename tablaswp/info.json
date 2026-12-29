@@ -1,14 +1,14 @@
 {
   "name": "TablasWP",
   "slug": "tablaswp",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/TablasWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.2.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.3.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 21:20:00",
+  "last_updated": "2026-12-28 21:45:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
@@ -16,7 +16,7 @@
     "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg"
   },
   "sections": {
-    "description": "<p><strong>TablasWP</strong> es un plugin moderno de WordPress estilo wpDataTables para crear tablas dinámicas, importar/exportar archivos CSV, TXT, TSV, JSON y Excel, procesar datos Server-Side y generar gráficos interactivos multi-motor (Chart.js, Google Charts, Highcharts y ApexCharts).</p>",
-    "changelog": "<h4>1.2.0</h4><ul><li>Botón <strong>Buscar actualizaciones</strong> integrado en el listado de Plugins de WordPress, cabecera del panel, Configuración y Acerca de / Soporte.</li><li>Eliminadas las secciones de Bóveda de Credenciales Externas, TablasWP AI y Endpoint MCP para una experiencia más limpia y directa; reemplazada por Configuración General (skin predeterminado, filas por página, formato de fecha/número).</li><li>Rediseño moderno e intuitivo estilo wpDataTables para el editor de tablas y gráficos: tarjetas visuales de orígenes de datos, selector visual de los 7 Skins, vista previa en vivo dentro del editor y auto-detección de columnas en el asistente de gráficos.</li><li>Importación Drag &amp; Drop desde archivos locales (.csv, .txt, .tsv, .json) con detección automática de delimitador y exportación completa a CSV, TXT, Excel y JSON tanto en Admin como en Frontend.</li></ul><h4>1.1.0</h4><ul><li>Interfaz visual completa en WordPress Admin y runtime frontend zero-build.</li></ul><h4>1.0.1</h4><ul><li>Modo abierto sin licencia e ícono SVG oficial.</li></ul>"
+    "description": "<p><strong>TablasWP</strong> es un plugin moderno y compacto para WordPress estilo wpDataTables: tablas editables, importación/exportación CSV/TXT/JSON/Excel, diseño y botones 100% configurables, impresión/PDF limpia solo de la tabla y gráficos interactivos multi-motor.</p>",
+    "changelog": "<h4>1.3.0</h4><ul><li>Opción para mostrar u ocultar el título de la tabla en Frontend.</li><li>Edición directa y guardado masivo de todos los datos importados (CSV, TXT, TSV, JSON).</li><li>Eliminada la primera columna «+» de ver más y los filtros internos de cada columna dentro de la tabla.</li><li>Diseño general más compacto, limpio y moderno.</li><li>Configuración completa de textos/etiquetas, tipografía de títulos y textos, estilos de botones (colores, tamaño, grosor, radio y hover) y colores personalizados del Skin visual.</li><li>Impresión / PDF aislada en iframe para imprimir únicamente los datos de la tabla (sin el resto de la página).</li></ul><h4>1.2.0</h4><ul><li>Botón Buscar actualizaciones, diseño moderno estilo wpDataTables e importación/exportación CSV/TXT/JSON.</li></ul>"
   }
 }
