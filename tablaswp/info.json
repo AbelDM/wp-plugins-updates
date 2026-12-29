@@ -1,0 +1,16 @@
+{
+  "name": "TablasWP",
+  "slug": "tablaswp",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/TablasWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.2",
+  "last_updated": "2026-12-28 20:45:00",
+  "sections": {
+    "description": "<p><strong>TablasWP</strong> es un plugin empresarial de WordPress para tablas dinámicas de gran escala, procesamiento Server-Side, gráficos interactivos multi-motor (Chart.js, Google Charts, Highcharts, ApexCharts), asistente TablasWP AI, endpoint MCP (Model Context Protocol) y ecosistema modular de Addons (Master-Detail, Powerful Filters, Report Builder, Form Bridges y Airtable).</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial completo de TablasWP (arquitectura PSR-4 PHP 8.2+).</li><li>Capa de seguridad empresarial: cifrado AES-256-CBC + HMAC-SHA256, licencias por dominio, revalidación WP-Cron y Feature Flags.</li><li>Motor CRUD, RBAC por rol/usuario, caché inteligente y conectores (Simple, CSV, Excel, JSON, XML, Serialized, Google Sheets, SQL/MySQL, BD Externas PDO, WP Query y WooCommerce).</li><li>Server-Side Processing, fórmulas seguras (SUM/AVG/MIN/MAX), formato condicional, UI React/Vite, 7 Skins y TableTools.</li><li>Motor modular de gráficos vinculados dinámicamente a filtros + TablasWP AI + Endpoint MCP JSON-RPC 2.0.</li><li>Ecosistema de 5 Addons activables: Master-Detail, Powerful Filters, Report Builder, Form Bridges y Airtable Connector.</li></ul>"
+  }
+}
