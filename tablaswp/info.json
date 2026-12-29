@@ -1,14 +1,14 @@
 {
   "name": "TablasWP",
   "slug": "tablaswp",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/TablasWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.3.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.4.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 21:45:00",
+  "last_updated": "2026-12-28 22:28:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
@@ -16,7 +16,7 @@
     "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg"
   },
   "sections": {
-    "description": "<p><strong>TablasWP</strong> es un plugin moderno y compacto para WordPress estilo wpDataTables: tablas editables, importación/exportación CSV/TXT/JSON/Excel, diseño y botones 100% configurables, impresión/PDF limpia solo de la tabla y gráficos interactivos multi-motor.</p>",
-    "changelog": "<h4>1.3.0</h4><ul><li>Opción para mostrar u ocultar el título de la tabla en Frontend.</li><li>Edición directa y guardado masivo de todos los datos importados (CSV, TXT, TSV, JSON).</li><li>Eliminada la primera columna «+» de ver más y los filtros internos de cada columna dentro de la tabla.</li><li>Diseño general más compacto, limpio y moderno.</li><li>Configuración completa de textos/etiquetas, tipografía de títulos y textos, estilos de botones (colores, tamaño, grosor, radio y hover) y colores personalizados del Skin visual.</li><li>Impresión / PDF aislada en iframe para imprimir únicamente los datos de la tabla (sin el resto de la página).</li></ul><h4>1.2.0</h4><ul><li>Botón Buscar actualizaciones, diseño moderno estilo wpDataTables e importación/exportación CSV/TXT/JSON.</li></ul>"
+    "description": "<p><strong>TablasWP</strong> es un plugin moderno, compacto y responsivo para WordPress estilo wpDataTables: tablas editables, importación/exportación agrupada con íconos, diseño y botones 100% configurables, impresión/PDF exclusiva de la tabla y gráficos interactivos multi-motor.</p>",
+    "changelog": "<h4>1.4.0</h4><ul><li>Corregido el color de fondo y texto en botones y enlaces-botón (prioridad CSS sobre estilos del tema de WordPress y aplicación exacta de colores configurados en botones primarios y de celda).</li><li>Diseño totalmente responsivo en móvil y tablet (barra de herramientas adaptable, scroll táctil fluido y pie de paginación apilable).</li><li>Agrupación de CSV, TXT, Excel, JSON y Copiar dentro de un único botón desplegable <strong>Exportar</strong> con íconos SVG y texto en peso <strong>400-Normal</strong>.</li><li>Opción de configurar íconos SVG para todos los botones (Exportar, Imprimir/PDF, Nueva fila, Botones de celda, Anterior y Siguiente).</li><li>Cuadro de búsqueda global más ancho en escritorio y 100% fluido en móvil.</li></ul><h4>1.3.0</h4><ul><li>Diseño compacto, título ocultable, textos/botones/skins configurables e impresión solo de la tabla.</li></ul>"
   }
 }
