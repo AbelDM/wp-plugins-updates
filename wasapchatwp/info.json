@@ -1,14 +1,14 @@
 {
   "name": "WasapChatWP",
   "slug": "wasapchatwp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/WasapChatWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/wasapchatwp-1.0.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/wasapchatwp-1.0.2.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-29 17:18:00",
+  "last_updated": "2026-12-29 17:45:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/wasapchatwp/icon.svg",
@@ -17,7 +17,7 @@
   },
   "sections": {
     "description": "<p>Plugin profesional de chat y botón flotante de WhatsApp multi-agente para <strong>WordPress</strong> y <strong>WooCommerce (HPOS)</strong>, con horarios semanales y turnos partidos en tiempo real, rotación Round-Robin, captura de leads Pre-Chat, analítica con exportación CSV, integración GA4/GTM/Meta Pixel, webhooks seguros y rendimiento optimizado sin jQuery.</p>",
-    "installation": "<ol><li>Sube <code>wasapchatwp-1.0.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>WasapChatWP</strong>.</li><li>Crea tu primer agente en <strong>WasapChatWP &gt; Agentes</strong> y personaliza el widget en <strong>WasapChatWP &gt; Ajustes</strong>.</li></ol>",
-    "changelog": "<h4>1.0.1</h4><ul><li>Nuevo <strong>ícono SVG propio</strong> para el menú de WordPress, cabecera del panel, lista de actualizaciones y modal de detalles del plugin.</li><li>Enlace directo <strong>Buscar actualizaciones</strong> en <code>plugins.php</code> y en <strong>WasapChatWP &gt; Soporte / Info</strong> con refresco inmediato del transient nativo de WordPress.</li><li>Publicación de Release oficial en GitHub con paquete ZIP instalable.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>WasapChatWP</strong> con arquitectura OOP PSR-4, cero dependencias de jQuery, carga condicional de assets y soporte RTL.</li><li>Gestión multi-agente con horarios semanales de turnos partidos, contador regresivo en tiempo real y rotación Round-Robin.</li><li>Integración profunda con WooCommerce (HPOS): botones en Producto (con opción de reemplazar Añadir al carrito), Carrito y Thank You con variables dinámicas.</li><li>Formulario Pre-Chat con tabla <code>wp_wcwp_leads</code>, exportación CSV segura, REST API endurecida (honeypot, rate limiting, validación Origin/Referer), webhooks anti-SSRF, bloque nativo de Gutenberg y actualizaciones automáticas desde GitHub.</li></ul>"
+    "installation": "<ol><li>Sube <code>wasapchatwp-1.0.2.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>WasapChatWP</strong>.</li><li>Crea tu primer agente en <strong>WasapChatWP &gt; Agentes</strong> y personaliza el widget en <strong>WasapChatWP &gt; Ajustes</strong>.</li></ol>",
+    "changelog": "<h4>1.0.2</h4><ul><li>Nueva sección <strong>Button Style (Estilo del Botón Shortcode)</strong> por agente con vista previa en vivo: <em>Button Label</em>, <em>Button Style</em> (Redondeado / Cuadrado / Contorno), <em>Button Background Color</em> y <em>Button Text Color</em>.</li><li>Etiqueta visual de estado <strong>Online / Offline</strong> (con contador regresivo en tiempo real) en los botones shortcode de cada agente.</li><li>Aislamiento CSS reforzado en el widget flotante (<code>#wcwp-widget.wcwp-widget</code> + variables CSS inline directas) para evitar que los estilos del tema activo sobrescriban colores, botones o posición.</li></ul><h4>1.0.1</h4><ul><li>Nuevo <strong>ícono SVG propio</strong> para el menú de WordPress, cabecera del panel, lista de actualizaciones y modal de detalles del plugin.</li><li>Enlace directo <strong>Buscar actualizaciones</strong> en <code>plugins.php</code> y en <strong>WasapChatWP &gt; Soporte / Info</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>WasapChatWP</strong>.</li></ul>"
   }
 }
