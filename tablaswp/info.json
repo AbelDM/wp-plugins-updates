@@ -1,14 +1,14 @@
 {
   "name": "TablasWP",
   "slug": "tablaswp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/TablasWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.1.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/tablaswp-1.2.0.zip",
   "requires": "6.4",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-28 21:05:00",
+  "last_updated": "2026-12-28 21:20:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg",
@@ -16,7 +16,7 @@
     "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/tablaswp/icon.svg"
   },
   "sections": {
-    "description": "<p><strong>TablasWP</strong> es un plugin abierto de WordPress para crear tablas dinámicas, gráficos interactivos multi-motor (Chart.js, Google Charts, Highcharts, ApexCharts), procesamiento Server-Side, asistente TablasWP AI, endpoint MCP y Addons modulares directamente desde el panel de WordPress.</p>",
-    "changelog": "<h4>1.1.0</h4><ul><li>Nueva interfaz visual completa en WordPress Admin para crear, editar y eliminar Tablas (Simple, CSV, Excel, JSON, XML, Serialized, Google Sheets, SQL, BD Externa, WP Query, WooCommerce, Airtable y Formularios).</li><li>Editor visual de columnas, fórmulas (SUM/AVG/MIN/MAX), hoja de cálculo de filas, selector de 7 Skins y copiado rápido de shortcodes.</li><li>Nueva pantalla de Constructor de Gráficos (Chart.js, Google Charts, Highcharts, ApexCharts) con vista previa en vivo y vinculación a filtros.</li><li>Nueva pantalla interactiva de TablasWP AI con vista previa de borradores antes de guardar.</li><li>Nuevo runtime frontend zero-build (assets/dist/frontend.js) incluido directamente en el ZIP para que los shortcodes [tablaswp] y [tablaswp_chart] funcionen de inmediato al instalar.</li></ul><h4>1.0.1</h4><ul><li>Modo abierto sin licencia e ícono SVG oficial.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de TablasWP.</li></ul>"
+    "description": "<p><strong>TablasWP</strong> es un plugin moderno de WordPress estilo wpDataTables para crear tablas dinámicas, importar/exportar archivos CSV, TXT, TSV, JSON y Excel, procesar datos Server-Side y generar gráficos interactivos multi-motor (Chart.js, Google Charts, Highcharts y ApexCharts).</p>",
+    "changelog": "<h4>1.2.0</h4><ul><li>Botón <strong>Buscar actualizaciones</strong> integrado en el listado de Plugins de WordPress, cabecera del panel, Configuración y Acerca de / Soporte.</li><li>Eliminadas las secciones de Bóveda de Credenciales Externas, TablasWP AI y Endpoint MCP para una experiencia más limpia y directa; reemplazada por Configuración General (skin predeterminado, filas por página, formato de fecha/número).</li><li>Rediseño moderno e intuitivo estilo wpDataTables para el editor de tablas y gráficos: tarjetas visuales de orígenes de datos, selector visual de los 7 Skins, vista previa en vivo dentro del editor y auto-detección de columnas en el asistente de gráficos.</li><li>Importación Drag &amp; Drop desde archivos locales (.csv, .txt, .tsv, .json) con detección automática de delimitador y exportación completa a CSV, TXT, Excel y JSON tanto en Admin como en Frontend.</li></ul><h4>1.1.0</h4><ul><li>Interfaz visual completa en WordPress Admin y runtime frontend zero-build.</li></ul><h4>1.0.1</h4><ul><li>Modo abierto sin licencia e ícono SVG oficial.</li></ul>"
   }
 }
