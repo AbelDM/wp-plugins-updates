@@ -1,16 +1,16 @@
 {
   "name": "LineaDeTiempoWP",
   "slug": "linea-de-tiempo-wp",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/LineaDeTiempoWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/linea-de-tiempo-wp/linea-de-tiempo-wp-1.3.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/linea-de-tiempo-wp/linea-de-tiempo-wp-1.4.0.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.0",
-  "last_updated": "2026-12-30 17:20:00",
+  "last_updated": "2026-12-30 17:34:00",
   "sections": {
-    "description": "<p>Plugin profesional de líneas de tiempo interactivas para WordPress con arquitectura OOP PSR-4, rendimiento Zero-jQuery, 6 layouts responsivos, tarjetas uniformes, carrusel horizontal con cantidad de tarjetas visibles configurable (1-6), 4 badges destacados configurables (INTERNO, EXTERNO, CONTEXTO, ACCIONES), año destacado en marcador centrado, buscador compacto y popup informativo directo.</p>",
-    "changelog": "<h4>1.3.0</h4><ul><li><strong>Tarjetas de tamaño uniforme:</strong> Altura homogénea en todos los layouts con pie alineado y recorte limpio de extracto.</li><li><strong>Línea de tiempo más ancha:</strong> Ancho máximo por defecto ampliado a 1360px (hasta 2400px) y eje central reforzado.</li><li><strong>Tarjetas blancas con color de Badge en marcador y etiqueta:</strong> Fondo blanco limpio en tarjetas; el marcador del eje y la etiqueta Badge usan el color del Badge seleccionado.</li><li><strong>Tarjetas visibles en Horizontal (1–6):</strong> Nueva opción en Ajustes, Generador Visual, Shortcode (<code>horizontal_visible</code>), Gutenberg, Elementor y WPBakery.</li></ul><h4>1.2.0</h4><ul><li>Año grande en marcador centrado, color de acento ligado al Badge y clic directo a popup informativo.</li></ul><h4>1.1.0</h4><ul><li>Estética mejorada, 4 badges configurables antes de la línea de tiempo, buscador compacto y eliminación de categorías visibles.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial completo.</li></ul>"
+    "description": "<p>Plugin profesional de líneas de tiempo interactivas para WordPress con arquitectura OOP PSR-4, rendimiento Zero-jQuery, 6 layouts responsivos, tarjetas uniformes, carrusel horizontal configurable (1-6 tarjetas con modo dividido foto a la derecha cuando se muestra 1 tarjeta), badges destacados grandes configurables, botón Leer Hito 100% personalizable y popup informativo directo.</p>",
+    "changelog": "<h4>1.4.0</h4><ul><li><strong>Badges más grandes:</strong> Etiquetas destacadas ampliadas después del buscador.</li><li><strong>Sin barra de scroll visible:</strong> Scrollbars ocultas en carrusel horizontal manteniendo navegación táctil y por controles.</li><li><strong>Horizontal con 1 tarjeta (foto a la derecha / info a la izquierda):</strong> Diseño dividido en 2 columnas cuando se configura 1 tarjeta visible.</li><li><strong>Botón Leer Hito configurable:</strong> Color de fondo, color de texto, hover fondo/texto, tamaño (px) y grosor tipográfico desde Ajustes.</li></ul><h4>1.3.0</h4><ul><li>Tarjetas uniformes blancas, línea más ancha, color de Badge en marcador y etiqueta, y cantidad configurable de tarjetas en Horizontal.</li></ul><h4>1.2.0</h4><ul><li>Año grande en marcador centrado, color de acento ligado al Badge y clic directo a popup informativo.</li></ul><h4>1.1.0</h4><ul><li>Estética mejorada, 4 badges configurables antes de la línea de tiempo, buscador compacto y eliminación de categorías visibles.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial completo.</li></ul>"
   }
 }
