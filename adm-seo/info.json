@@ -1,0 +1,16 @@
+{
+  "name": "ADM SEO",
+  "slug": "adm-seo",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/ADM-SEO",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/adm-seo/adm-seo-1.0.0.zip",
+  "requires": "6.4",
+  "tested": "6.7",
+  "requires_php": "8.1",
+  "last_updated": "2026-12-29 19:20:00",
+  "sections": {
+    "description": "<p>ADM SEO es un plugin SEO técnico y GEO ultraligero para WordPress, sin publicidad ni bloat, con interfaz moderna (Modo Básico/Avanzado), analizador multi-keyword 0-100, Sitemaps XML + Video/News, /llms.txt, AI Bot Blocker, Schema @graph, Redirecciones/404, Bulk Editor e IA BYOK cifrada.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial completo de ADM SEO: Meta/Social y &lt;head&gt; limpio, vista previa en vivo (Google Desktop/Mobile, OG, X, Slack), Sitemaps XML + imágenes/Video/News, /llms.txt, AI Bot Blocker, IndexNow, Breadcrumbs, Schema JSON-LD @graph + Schema Aggregation, Redirecciones (301/302/307/410/451 + Regex) y Monitor 404, Analizador Multi-Keyword 0-100 y legibilidad en español, Índice de enlaces internos, Auditoría, Image SEO, Bulk Editor, IA BYOK cifrada (AES-256-CBC), Importador 1 clic (Yoast/Rank Math), Task List SEO, Escáner de enlaces rotos, White-Label y actualizador automático vía GitHub.</li></ul>"
+  }
+}
