@@ -1,14 +1,14 @@
 {
   "name": "Share2SocialWP",
   "slug": "share2socialwp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/Share2SocialWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.0.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.1.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-29 21:05:00",
+  "last_updated": "2026-12-29 21:25:00",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-128x128.svg",
     "2x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-256x256.svg",
@@ -16,7 +16,7 @@
   },
   "sections": {
     "description": "<p><strong>Share2SocialWP</strong> es un plugin autónomo, ultraligero, modular (OOP PSR-4) y <strong>100% cookieless</strong> para WordPress diseñado para compartir contenido en más de 40 redes sociales, mostrar contadores híbridos First-Party, capturar leads, generar citas compartibles y medir resultados con analítica interna privada optimizada para Core Web Vitals.</p>",
-    "installation": "<ol><li>Sube <code>share2socialwp-1.0.0.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
-    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial con arquitectura OOP PSR-4 (PHP 8.1+, WordPress 6.2+) y tablas SQL limpias cookieless (<code>s2swp_analytics</code>, <code>s2swp_counters</code>, <code>s2swp_leads</code>).</li><li>Modo <strong>Zero-JS por defecto</strong> con carga condicional estricta e íconos SVG inline para más de 40 redes sociales.</li><li>16 plantillas CSS modernas, Modo Oscuro automático/manual y panel SaaS con <strong>Live Preview en tiempo real</strong> y reordenamiento Drag &amp; Drop.</li><li>Ubicaciones estáticas, barra lateral flotante, barra inferior móvil con <strong>Web Share API</strong>, botón circular FAB, Fly-in, Exit Intent, imágenes y WooCommerce.</li><li>Contadores híbridos (First-Party + API opcional + Share Recovery), analítica interna cookieless con gráficos en Canvas (7/30/90 días), Highlight to Share, Click to Tweet, Social Followers, After Share Actions con captura de leads y exportación CSV.</li><li>Shortcodes, bloques nativos de Gutenberg, elementos para WPBakery Page Builder y motor de actualizaciones automáticas vía GitHub.</li></ul>"
+    "installation": "<ol><li>Sube <code>share2socialwp-1.0.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
+    "changelog": "<h4>1.0.1</h4><ul><li><strong>Texto configurable del contador total:</strong> Ahora puedes personalizar la etiqueta del contador total desde <em>Contadores</em> o vía shortcode <code>total_label</code> (por defecto: <strong>COMPARTIR EN</strong>).</li><li><strong>Exportar PDF e Imprimir solo la zona del contenido:</strong> Nueva acción <strong>Exportar PDF</strong> con ícono SVG inline y motor aislado que imprime/exporta únicamente el artículo y su título (omitiendo cabeceras, menús, sidebars, comentarios, botones sociales y footer), con selector CSS personalizable opcional.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial con arquitectura OOP PSR-4 (PHP 8.1+, WordPress 6.2+), modo Zero-JS por defecto, 40+ redes SVG inline, 16 plantillas CSS, Modo Oscuro, Live Preview, contadores híbridos, analítica cookieless, Highlight to Share, Click to Tweet, Social Followers, After Share Actions + Leads CSV, Gutenberg, WPBakery y actualizaciones vía GitHub.</li></ul>"
   }
 }
