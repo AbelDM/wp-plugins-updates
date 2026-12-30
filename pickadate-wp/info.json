@@ -1,0 +1,17 @@
+{
+  "name": "PickAdateWP",
+  "slug": "pickadate-wp",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/PickAdateWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/pickadate-wp/pickadate-wp-1.0.0.zip",
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-30 15:55:00",
+  "sections": {
+    "description": "<p><strong>PickAdateWP</strong> convierte cualquier campo de texto en Contact Form 7, WPForms, Elementor, Divi, Ninja Forms, Fluent Forms, Forminator, Formidable o Gravity Forms en un selector de fechas, horas y reservas avanzado con motor real de disponibilidad, bloqueo atómico y compatibilidad total con sistemas de caché.</p>",
+    "installation": "<p>Sube el archivo <code>pickadate-wp.zip</code> desde <strong>Plugins → Añadir nuevo → Subir plugin</strong> y actívalo.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial completo con arquitectura PSR-4, 5 tablas SQL personalizadas (<code>dbDelta</code>) y seguridad Zero-Trust.</li><li>Motor de disponibilidad con 5 tipos de reserva + Modo Simple, múltiples turnos por día, buffers, aviso mínimo, excepciones de fecha, bloqueo atómico (<code>FOR UPDATE</code>) y retención temporal Soft Lock.</li><li>6 plantillas rápidas (Presets) bajo demanda y CRUD completo de Recursos, Reservas y Excepciones.</li><li>Datepicker Vanilla JS ES6+ sin dependencias (Light/Dark/Auto, Pop-up/Inline, 55+ idiomas, 19 formatos, ARIA/teclado), Live Admin Preview, REST API cache-safe, Visual Field Connector e integración nativa estricta con Contact Form 7.</li><li>Sincronización iCal (<code>.ics</code>) bidireccional con protección SSRF, Webhooks firmados HMAC-SHA256, integración WooCommerce, autogestión por token + WhatsApp, portabilidad JSON/CSV seguro, estadísticas ligeras y actualizador automático GitHub.</li></ul>"
+  }
+}
