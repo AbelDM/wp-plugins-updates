@@ -1,0 +1,16 @@
+{
+  "name": "LineaDeTiempoWP",
+  "slug": "linea-de-tiempo-wp",
+  "version": "1.0.0",
+  "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/LineaDeTiempoWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/linea-de-tiempo-wp/linea-de-tiempo-wp-1.0.0.zip",
+  "requires": "6.0",
+  "tested": "6.7",
+  "requires_php": "8.0",
+  "last_updated": "2026-12-30 16:15:00",
+  "sections": {
+    "description": "<p>Plugin profesional de líneas de tiempo interactivas para WordPress con arquitectura OOP PSR-4, rendimiento Zero-jQuery, 6 layouts responsivos, 6+ skins, modo oscuro automático, fechas históricas anteriores a 1970 y eras A.C./D.C., buscador instantáneo en vivo, navegador por años, carga diferida multimedia, Schema.org JSON-LD y soporte nativo para Gutenberg, Elementor y WPBakery.</p>",
+    "changelog": "<h4>1.0.0</h4><ul><li><strong>Lanzamiento inicial:</strong> Arquitectura OOP PSR-4 (<code>LineaDeTiempoWP\\</code>) con hardening OWASP y 100% Zero-jQuery en frontend.</li><li><strong>Cronología avanzada:</strong> CPT <code>ldtwp_story</code>, taxonomía <code>ldtwp_timeline</code>, ordenación Drag &amp; Drop y soporte nativo para fechas históricas anteriores a 1970, eras A.C./D.C. y modo Paso/Etapa.</li><li><strong>6 Layouts y 6+ Skins:</strong> Vertical alternado, Vertical izquierda/derecha, Compacto/Masonry, Horizontal con Scroll Snap y teclado, Roadmap y Pestañas cronológicas + Modo Oscuro automático/manual.</li><li><strong>Funciones superiores:</strong> Scroll Progress Line, Year Navigator pegajoso, Live Search + filtros combinados, AJAX Cargar más con Skeleton Loader, modal accesible, Video Lazy Facade y Schema.org JSON-LD.</li><li><strong>Constructores y utilidades:</strong> Bloque nativo de Gutenberg, Elementor Widget, WPBakery Element, Generador Visual de Shortcodes con vista previa en vivo, Importar/Exportar CSV/JSON y actualizaciones automáticas.</li></ul>"
+  }
+}
