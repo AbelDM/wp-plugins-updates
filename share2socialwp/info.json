@@ -1,14 +1,14 @@
 {
   "name": "Share2SocialWP",
   "slug": "share2socialwp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/Share2SocialWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.2.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-29 21:25:00",
+  "last_updated": "2026-12-29 21:32:00",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-128x128.svg",
     "2x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-256x256.svg",
@@ -16,7 +16,7 @@
   },
   "sections": {
     "description": "<p><strong>Share2SocialWP</strong> es un plugin autónomo, ultraligero, modular (OOP PSR-4) y <strong>100% cookieless</strong> para WordPress diseñado para compartir contenido en más de 40 redes sociales, mostrar contadores híbridos First-Party, capturar leads, generar citas compartibles y medir resultados con analítica interna privada optimizada para Core Web Vitals.</p>",
-    "installation": "<ol><li>Sube <code>share2socialwp-1.0.1.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
-    "changelog": "<h4>1.0.1</h4><ul><li><strong>Texto configurable del contador total:</strong> Ahora puedes personalizar la etiqueta del contador total desde <em>Contadores</em> o vía shortcode <code>total_label</code> (por defecto: <strong>COMPARTIR EN</strong>).</li><li><strong>Exportar PDF e Imprimir solo la zona del contenido:</strong> Nueva acción <strong>Exportar PDF</strong> con ícono SVG inline y motor aislado que imprime/exporta únicamente el artículo y su título (omitiendo cabeceras, menús, sidebars, comentarios, botones sociales y footer), con selector CSS personalizable opcional.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial con arquitectura OOP PSR-4 (PHP 8.1+, WordPress 6.2+), modo Zero-JS por defecto, 40+ redes SVG inline, 16 plantillas CSS, Modo Oscuro, Live Preview, contadores híbridos, analítica cookieless, Highlight to Share, Click to Tweet, Social Followers, After Share Actions + Leads CSV, Gutenberg, WPBakery y actualizaciones vía GitHub.</li></ul>"
+    "installation": "<ol><li>Sube <code>share2socialwp-1.0.2.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
+    "changelog": "<h4>1.0.2</h4><ul><li><strong>Corrección crítica de carga de scripts en footer:</strong> Se adelantaron los hooks <code>wp_footer</code> antes de prioridad 20 y se añadió respaldo <code>ensure_footer_assets</code> (prioridad 18) para garantizar que <code>share2socialwp.js</code> siempre se cargue cuando se usan botones interactivos (Copiar enlace, Imprimir, Exportar PDF, Más redes).</li><li><strong>Impresión y Exportación PDF aislada vía <code>@media print</code>:</strong> Reemplazado el iframe diferido por aislamiento síncrono del DOM (<code>#s2swp-print-root</code>) dentro del gesto de clic del usuario, eliminando bloqueos de CSP/navegadores y páginas en blanco.</li><li><strong>Copiar enlace reforzado:</strong> Respaldo mejorado compatible con HTTP, iOS y clics sobre SVG/nodos de texto.</li></ul><h4>1.0.1</h4><ul><li>Texto configurable del contador total (por defecto <strong>COMPARTIR EN</strong>) y nueva acción <strong>Exportar PDF</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de Share2SocialWP.</li></ul>"
   }
 }
