@@ -1,14 +1,14 @@
 {
   "name": "Share2SocialWP",
   "slug": "share2socialwp",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/Share2SocialWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.2.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/share2socialwp/share2socialwp-1.0.3.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-29 21:32:00",
+  "last_updated": "2026-12-30 15:30:00",
   "icons": {
     "1x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-128x128.svg",
     "2x": "https://raw.githubusercontent.com/AbelDM/Share2SocialWP/main/assets/images/icon-256x256.svg",
@@ -16,7 +16,7 @@
   },
   "sections": {
     "description": "<p><strong>Share2SocialWP</strong> es un plugin autónomo, ultraligero, modular (OOP PSR-4) y <strong>100% cookieless</strong> para WordPress diseñado para compartir contenido en más de 40 redes sociales, mostrar contadores híbridos First-Party, capturar leads, generar citas compartibles y medir resultados con analítica interna privada optimizada para Core Web Vitals.</p>",
-    "installation": "<ol><li>Sube <code>share2socialwp-1.0.2.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
-    "changelog": "<h4>1.0.2</h4><ul><li><strong>Corrección crítica de carga de scripts en footer:</strong> Se adelantaron los hooks <code>wp_footer</code> antes de prioridad 20 y se añadió respaldo <code>ensure_footer_assets</code> (prioridad 18) para garantizar que <code>share2socialwp.js</code> siempre se cargue cuando se usan botones interactivos (Copiar enlace, Imprimir, Exportar PDF, Más redes).</li><li><strong>Impresión y Exportación PDF aislada vía <code>@media print</code>:</strong> Reemplazado el iframe diferido por aislamiento síncrono del DOM (<code>#s2swp-print-root</code>) dentro del gesto de clic del usuario, eliminando bloqueos de CSP/navegadores y páginas en blanco.</li><li><strong>Copiar enlace reforzado:</strong> Respaldo mejorado compatible con HTTP, iOS y clics sobre SVG/nodos de texto.</li></ul><h4>1.0.1</h4><ul><li>Texto configurable del contador total (por defecto <strong>COMPARTIR EN</strong>) y nueva acción <strong>Exportar PDF</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de Share2SocialWP.</li></ul>"
+    "installation": "<ol><li>Sube <code>share2socialwp-1.0.3.zip</code> desde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>Share2SocialWP</strong>.</li><li>Configura tus redes, ubicaciones, estilos con <strong>Live Preview</strong> y herramientas de conversión desde el menú <strong>Share2SocialWP</strong>.</li></ol>",
+    "changelog": "<h4>1.0.3</h4><ul><li><strong>Botones de acción nativos <code>&lt;button&gt;</code>:</strong> Copiar enlace, Imprimir y Exportar PDF ahora se renderizan como <code>&lt;button type=&quot;button&quot;&gt;</code> evitando que scripts de smooth-scroll (<code>a[href^=&quot;#&quot;]</code>) de temas o constructores intercepten los clics.</li><li><strong>Listener en fase de captura + respaldo CSS inline de impresión:</strong> El manejador de clics corre en fase de captura (antes de cualquier <code>stopPropagation()</code> del tema) e inyecta reglas <code>@media print</code> en tiempo de ejecución incluso si la caché de CSS no ha expirado.</li></ul><h4>1.0.2</h4><ul><li>Carga garantizada de scripts en footer y aislamiento síncrono de impresión/PDF.</li></ul><h4>1.0.1</h4><ul><li>Texto configurable del contador total (por defecto <strong>COMPARTIR EN</strong>) y acción <strong>Exportar PDF</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de Share2SocialWP.</li></ul>"
   }
 }
