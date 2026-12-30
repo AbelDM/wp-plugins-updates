@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="ccwp-grad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#ccwp-grad)"/>
+  <path d="M40 82H35C29.477 82 25 77.523 25 72V37C25 31.477 29.477 27 35 27H70C75.523 27 80 31.477 80 37V42" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  <rect x="46" y="46" width="57" height="57" rx="12" fill="#0F172A" fill-opacity="0.24" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M62 75.5L71 84.5L88 66.5" stroke="#4ADE80" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "name": "CopyClickWP",
+  "slug": "copyclickwp",
+  "version": "1.0.0",
+  "author": "<a href=\"https://wa.me/51994447715\">Abel Daza</a>",
+  "homepage": "https://github.com/AbelDM/CopyClickWP",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/copyclickwp/copyclickwp-1.0.0.zip",
+  "requires": "5.8",
+  "tested": "6.7",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-29 20:15:00",
+  "icons": {
+    "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/copyclickwp/icon.svg",
+    "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/copyclickwp/icon.svg",
+    "2x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/copyclickwp/icon.svg",
+    "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/copyclickwp/icon.svg"
+  },
+  "sections": {
+    "description": "<p><strong>CopyClickWP</strong> añade una experiencia moderna, accesible (A11y) y ultraligera para copiar bloques de código <code>&lt;pre&gt;</code> y fragmentos <code>&lt;code&gt;</code> en línea con un solo clic.</p><ul><li>Diferenciación automática entre bloques <code>&lt;pre&gt;</code> y código en línea <code>&lt;code&gt;</code>.</li><li>Badge automático de lenguaje (PHP, JS, CSS, HTML, Bash, SQL, etc.).</li><li>Limpieza inteligente de números de línea y prompts de terminal (<code>$ </code>, <code>&gt; </code>).</li><li>Carga condicional de CSS y JS para máximo rendimiento (WPO).</li><li>Compatible con Gutenberg, Classic Editor, WPBakery y Elementor.</li></ul>",
+    "installation": "<ol><li>Descarga el archivo <code>copyclickwp-1.0.0.zip</code>.</li><li>En WordPress, ve a <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong>.</li><li>Activa <strong>CopyClickWP</strong> y personalízalo en <strong>Ajustes &gt; CopyClickWP</strong>.</li></ol>",
+    "changelog": "<h4>1.0.0</h4><ul><li>Lanzamiento inicial de <strong>CopyClickWP</strong>.</li><li>Botón flotante accesible con temas Claro, Oscuro (GitHub Dark / VS Code) y Personalizado.</li><li>Copia directa con tooltip discreto para etiquetas <code>&lt;code&gt;</code> en línea.</li><li>Vista previa interactiva en tiempo real en el panel de ajustes.</li><li>Sistema nativo de búsqueda y aplicación de actualizaciones desde GitHub.</li></ul>"
+  }
+}
