@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AwardsWP">
+  <defs>
+    <linearGradient id="awpGold" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="awpShine" x1="18" y1="10" x2="46" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#111827"/>
+  <path d="M21 15h22v12c0 6.627-4.925 12-11 12s-11-5.373-11-12V15Z" fill="url(#awpGold)"/>
+  <path d="M21 18h-5a2 2 0 0 0-2 2v2c0 4.418 3.134 8 7 8v-3.5c-1.933 0-3.5-1.79-3.5-4V21.5H21V18Zm22 0h5a2 2 0 0 1 2 2v2c0 4.418-3.134 8-7 8v-3.5c1.933 0 3.5-1.79 3.5-4V21.5H43V18Z" fill="url(#awpShine)"/>
+  <path d="M29 38h6v7h-6z" fill="url(#awpGold)"/>
+  <rect x="22" y="45" width="20" height="4.5" rx="2.25" fill="url(#awpShine)"/>
+  <path d="M32 19.5l1.55 3.14 3.45.5-2.5 2.44.59 3.44L32 27.4l-3.09 1.62.59-3.44-2.5-2.44 3.45-.5L32 19.5Z" fill="#FFFBEB"/>
+</svg>
