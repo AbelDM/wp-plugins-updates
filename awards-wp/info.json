@@ -1,15 +1,15 @@
 {
   "name": "AwardsWP",
   "slug": "awards-wp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/AwardsWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/awards-wp/awards-wp-1.0.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/awards-wp/awards-wp-1.0.2.zip",
   "requires": "6.2",
   "tested": "6.7",
   "requires_php": "8.2",
-  "last_updated": "2026-12-31 16:55:00",
+  "last_updated": "2026-12-31 17:12:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/awards-wp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/awards-wp/icon.svg",
@@ -17,8 +17,8 @@
     "default": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/awards-wp/icon.svg"
   },
   "sections": {
-    "description": "<p><strong>AwardsWP</strong> es un plugin profesional para WordPress diseñado para gestionar y mostrar Premios, Nominaciones, Reconocimientos y distinciones personalizadas con vistas <strong>Grid</strong>, <strong>Timeline</strong> y <strong>Carousel</strong>, Modal de Vista Rápida accesible, filtros en vivo sin jQuery, Schema.org JSON-LD, Importación/Exportación segura JSON/CSV y actualizaciones automáticas.</p>",
-    "installation": "<p>1. Sube el archivo <code>awards-wp-1.0.1.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.<br>2. Activa <strong>AwardsWP</strong>.<br>3. Añade tus premios y utiliza el shortcode <code>[awards_wp]</code> o el bloque Gutenberg <strong>AwardsWP</strong>.</p>",
-    "changelog": "<h4>1.0.1</h4><ul><li>Rediseño completo de tarjetas con estética moderna, creativa y didáctica, vitrina para ver la <strong>imagen del trofeo completa</strong> (<code>object-fit: contain</code>) y sin fondo rojo heredado del tema.</li><li>Nuevos ajustes de tipografía del título de la tarjeta (<strong>color, tamaño y grosor</strong>) y aplicación garantizada de los colores configurados frente a cualquier tema de WordPress.</li><li>Bloque <strong>Otorgado por:</strong> visible en la tarjeta y listado completo y compacto de enlaces bajo la etiqueta <strong>Fuente:</strong>.</li><li>Acciones simplificadas: botón <strong>Ver detalles</strong> en la tarjeta y botón <strong>Ver más</strong> en el popup.</li><li>Botón de cerrar (<code>&times;</code>) de alto contraste reubicado <strong>fuera del popup</strong>.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de AwardsWP con arquitectura orientada a objetos PSR-4 (PHP 8.2+) y cero jQuery en frontend.</li></ul>"
+    "description": "<p><strong>AwardsWP</strong> es un plugin profesional para WordPress diseñado para gestionar y mostrar Premios, Nominaciones, Reconocimientos y distinciones personalizadas con vistas <strong>Grid</strong>, <strong>Timeline</strong> y <strong>Carousel</strong>, Modal de Vista Rápida accesible con ampliación de imagen Lightbox, filtros en vivo sin jQuery, Schema.org JSON-LD, Importación/Exportación segura JSON/CSV y actualizaciones automáticas.</p>",
+    "installation": "<p>1. Sube el archivo <code>awards-wp-1.0.2.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong>.<br>2. Activa <strong>AwardsWP</strong>.<br>3. Añade tus premios y utiliza el shortcode <code>[awards_wp]</code> o el bloque Gutenberg <strong>AwardsWP</strong>.</p>",
+    "changelog": "<h4>1.0.2</h4><ul><li><strong>Ampliación de imagen (Lightbox):</strong> Ahora la imagen del premio se puede ampliar a pantalla completa desde la tarjeta y desde el popup.</li><li><strong>Botón «Ver detalles» personalizable:</strong> Nuevos ajustes en <em>Ajustes &rarr; Diseño</em> para configurar <strong>color, tamaño y grosor</strong> del texto del botón.</li><li><strong>Modo Timeline mejorado:</strong> En la vista Timeline se oculta el año repetido en la tarjeta y en su lugar se muestra la <strong>categoría</strong>.</li><li><strong>Pestaña de Actualizaciones y Soporte simplificada:</strong> Se retiró el enlace/URL de GitHub del panel de ajustes.</li></ul><h4>1.0.1</h4><ul><li>Rediseño completo de tarjetas con estética moderna, creativa y didáctica, imagen completa del trofeo, tipografía editable del título, bloque Otorgado por:, fuentes compactas completas y botón de cerrar fuera del popup.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de AwardsWP con arquitectura orientada a objetos PSR-4 (PHP 8.2+) y cero jQuery en frontend.</li></ul>"
   }
 }
