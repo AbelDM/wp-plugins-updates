@@ -1,15 +1,15 @@
 {
   "name": "TestimoniosWP",
   "slug": "testimonios-wp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "author_profile": "https://wa.me/51994447715",
   "homepage": "https://github.com/AbelDM/TestimoniosWP",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/testimonios-wp/testimonios-wp-1.0.1.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/testimonios-wp/testimonios-wp-1.0.2.zip",
   "requires": "6.5",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-30 20:50:00",
+  "last_updated": "2026-12-30 21:00:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/testimonios-wp/icon.svg",
     "1x": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/testimonios-wp/icon.svg",
@@ -18,8 +18,8 @@
   },
   "sections": {
     "description": "<p><strong>TestimoniosWP</strong> es un plugin profesional de testimonios, reseñas, video-testimonios WebRTC, 13 layouts responsivos sin jQuery, Schema JSON-LD, formularios ilimitados con Enlace Mágico / QR para WhatsApp, Webhooks firmados HMAC-SHA256 e Inteligencia Artificial BYOK.</p>",
-    "installation": "<p>Sube el archivo <code>testimonios-wp-1.0.1.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong> y actívalo.</p>",
-    "changelog": "<h4>1.0.1</h4><ul><li>Endurecimiento de activación en PHP 8.1–8.3 y WordPress 6.7+: refresco diferido de rewrite rules, firmas seguras para todos los hooks de WordPress y paquete ZIP con entradas de directorio POSIX estándar.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de TestimoniosWP con arquitectura PSR-4 PHP 8.1+ y cero jQuery en el frontend.</li><li>13 layouts avanzados (Grid, Carousel, Slider con Slide/Fade/Flip/Spring, Thumbnail Slider, Masonry, Isotope, Bento Grid, Marquee, List, Zigzag, Stacked Cards, Spotlight, Polaroid) y 15 temas visuales.</li><li>Filtros AJAX en vivo por grupo y calificación, búsqueda instantánea con debounce y paginación AJAX (Números, Cargar más, Infinite Scroll).</li><li>Video Testimonios con Grabador WebRTC integrado y Video Facade (Lazy Load).</li><li>Formularios ilimitados (inline/popup), moderación automática por estrellas, correos transaccionales, Webhooks firmados HMAC-SHA256 y generador de Enlace Mágico + Código QR SVG local para WhatsApp.</li><li>Bloques nativos de Gutenberg (API v3) compatibles con el editor iframed + Patrones listos.</li><li>Módulo de Inteligencia Artificial BYOK (Gemini / OpenAI / Groq) con cifrado AES-256-GCM/CBC, AI Review Summary y Build with AI.</li><li>Importación/Exportación CSV y JSON con protección contra CSV Injection y actualizador automático nativo vía GitHub.</li></ul>"
+    "installation": "<p>Sube el archivo <code>testimonios-wp-1.0.2.zip</code> desde <strong>Plugins &rarr; Añadir nuevo &rarr; Subir plugin</strong> y actívalo.</p>",
+    "changelog": "<h4>1.0.2</h4><ul><li>Eliminada colisión de constantes, opciones, handles y slugs con <strong>TraduceWP</strong> (aislados bajo <code>TESTWP_*</code> y <code>testwp_*</code> para coexistencia 100% compatible).</li></ul><h4>1.0.1</h4><ul><li>Endurecimiento de activación en PHP 8.1–8.3 y WordPress 6.7+: refresco diferido de rewrite rules, firmas seguras para todos los hooks de WordPress y paquete ZIP con entradas de directorio POSIX estándar.</li></ul><h4>1.0.0</h4><ul><li>Lanzamiento inicial de TestimoniosWP con arquitectura PSR-4 PHP 8.1+ y cero jQuery en el frontend.</li><li>13 layouts avanzados (Grid, Carousel, Slider con Slide/Fade/Flip/Spring, Thumbnail Slider, Masonry, Isotope, Bento Grid, Marquee, List, Zigzag, Stacked Cards, Spotlight, Polaroid) y 15 temas visuales.</li><li>Filtros AJAX en vivo por grupo y calificación, búsqueda instantánea con debounce y paginación AJAX (Números, Cargar más, Infinite Scroll).</li><li>Video Testimonios con Grabador WebRTC integrado y Video Facade (Lazy Load).</li><li>Formularios ilimitados (inline/popup), moderación automática por estrellas, correos transaccionales, Webhooks firmados HMAC-SHA256 y generador de Enlace Mágico + Código QR SVG local para WhatsApp.</li><li>Bloques nativos de Gutenberg (API v3) compatibles con el editor iframed + Patrones listos.</li><li>Módulo de Inteligencia Artificial BYOK (Gemini / OpenAI / Groq) con cifrado AES-256-GCM/CBC, AI Review Summary y Build with AI.</li><li>Importación/Exportación CSV y JSON con protección contra CSV Injection y actualizador automático nativo vía GitHub.</li></ul>"
   },
   "banners": {
     "low": "",
