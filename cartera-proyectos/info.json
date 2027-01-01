@@ -1,19 +1,19 @@
 {
   "name": "Cartera de Proyectos",
   "slug": "cartera-proyectos",
-  "version": "1.11.2",
+  "version": "1.11.3",
   "author": "<a href='https://wa.me/51994447715'>Abel Daza</a>",
   "homepage": "https://github.com/AbelDM/cartera_proyectos",
-  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.11.2.zip",
+  "download_url": "https://raw.githubusercontent.com/AbelDM/wp-plugins-updates/main/cartera-proyectos/cartera-proyectos-1.11.3.zip",
   "requires": "6.0",
   "tested": "6.7",
   "requires_php": "8.1",
-  "last_updated": "2026-12-28 17:10:00",
+  "last_updated": "2027-01-01 01:55:00",
   "icons": {
     "svg": "https://raw.githubusercontent.com/AbelDM/cartera_proyectos/main/assets/images/plugin-icon.svg"
   },
   "sections": {
     "description": "<p>Plugin profesional, moderno, ligero y blindado en seguridad para WordPress orientado a gestionar y exhibir portafolios de proyectos sociales, ambientales e institucionales mediante [cartera_proyectos], filtros AJAX, Mapa del Perú interactivo, detección automática de proyectos finalizados por fecha, ajustes exclusivos del Popup de Proyectos y un Slider de Proyectos nativo para WPBakery Page Builder.</p>",
-    "changelog": "<h4>1.11.2</h4><ul><li><strong>Mejora visual en el Slider de Proyectos (WPBakery):</strong> botón de acción rediseñado con fondo y hover coherentes con los ajustes del plugin (protegido contra estilos de temas), y aumento de tamaño en el título (mínimo 19px) y la descripción breve (0.96rem, hasta 3 líneas) para mayor legibilidad.</li></ul><h4>1.11.1</h4><ul><li>Elemento renombrado a <em>Slider de Proyectos</em> y botones previo/siguiente compactos (30px) con flechas SVG nítidas.</li></ul>"
+    "changelog": "<h4>1.11.3</h4><ul><li><strong>Imágenes completas en el Slider de Proyectos (WPBakery):</strong> se eliminó el recorte forzado 16:10 y <code>object-fit: cover</code> en las tarjetas del slider para que cada portada de proyecto se visualice completa sin cortes (<code>height: auto; object-fit: contain</code>).</li></ul><h4>1.11.2</h4><ul><li>Botón mejorado y mayor tamaño de título y descripción en el Slider de Proyectos (WPBakery).</li></ul>"
   }
 }
